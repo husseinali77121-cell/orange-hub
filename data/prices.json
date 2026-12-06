@@ -1,0 +1,6726 @@
+{
+ "source": "orange price list 6-12-2026 (PDF printed 06-Dec-2026)",
+ "currency": "EGP",
+ "tests": [
+  {
+   "name": "IgE Food allergy test panel",
+   "category": "Allergy Screen",
+   "price": 2500.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgE for milk allergy Rast",
+   "category": "Allergy Screen",
+   "price": 1300.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgE Inhalant allergy panel",
+   "category": "Allergy Screen",
+   "price": 2000.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgE Specific Rast Gluten",
+   "category": "Allergy Screen",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mixed Allergy Panel (Food &",
+   "category": "Allergy Screen",
+   "price": 4000.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Pediatric Panel (Food & Inhalant)",
+   "category": "Allergy Screen",
+   "price": 2500.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Rast for drugs",
+   "category": "Allergy Screen",
+   "price": 2500.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tuberculin Skin Test",
+   "category": "Allergy Screen",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Skin test",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Cardiolipin IgG (ACL IgG)",
+   "category": "Antiphospholipid antibody syndrome",
+   "price": 700.0,
+   "result_days": 6,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Cardiolipin IgM (ACL IgM)",
+   "category": "Antiphospholipid antibody syndrome",
+   "price": 700.0,
+   "result_days": 6,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Phospholipid IgG (APL IgG)",
+   "category": "Antiphospholipid antibody syndrome",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Phospholipid IgM (APL IgM)",
+   "category": "Antiphospholipid antibody syndrome",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lupus Anticoagulant",
+   "category": "Antiphospholipid antibody syndrome",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "2.0 ml. frozen citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin (Ascitic Fluid)",
+   "category": "Ascitic Fluid Chemistry Profile",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ascitic Fluid Examination",
+   "category": "Ascitic Fluid Chemistry Profile",
+   "price": 550.0,
+   "result_days": 2,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose (Ascitic Fluid)",
+   "category": "Ascitic Fluid Chemistry Profile",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LDH (Ascitic Fluid)",
+   "category": "Ascitic Fluid Chemistry Profile",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Total Protein (Ascitic Fluid)",
+   "category": "Ascitic Fluid Chemistry Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Acetylcholine receptor Ab",
+   "category": "Autoimmune diseases",
+   "price": 3000.0,
+   "result_days": 20,
+   "collection": "2 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "AChE (Acetylcholinesterase)",
+   "category": "Autoimmune diseases",
+   "price": 1500.0,
+   "result_days": 15,
+   "collection": "2.0 ml. frozen plasma/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Actin Antibodies",
+   "category": "Autoimmune diseases",
+   "price": 1700.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Activated protein C resistance",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 7,
+   "collection": "2.0 ml. frozen citrated plasma 3.8%",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANA (Antinuclear Ab)",
+   "category": "Autoimmune diseases",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANA (Antinuclear Ab) titre by IF",
+   "category": "Autoimmune diseases",
+   "price": 800.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANA (Immunoblot technique)",
+   "category": "Autoimmune diseases",
+   "price": 1800.0,
+   "result_days": 3,
+   "collection": "3 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANCA - C",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANCA - P",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ANCA (Anti neutrophil Cytoplasmic",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Anti CCP",
+   "category": "Autoimmune diseases",
+   "price": 1400.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Centromere Ab",
+   "category": "Autoimmune diseases",
+   "price": 600.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Endomysial IgA (EMA IgA)",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Endomysial IgG (EMA IgG)",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Endomysial IgM (EMA IgM)",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Gad Abs",
+   "category": "Autoimmune diseases",
+   "price": 2600.0,
+   "result_days": 8,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens (LC1)",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens (M2)",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens (SLA)",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Hepatic Soluble Antigens",
+   "category": "Autoimmune diseases",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Insulin Abs.",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti intrinsic factor Abs.",
+   "category": "Autoimmune diseases",
+   "price": 3000.0,
+   "result_days": 8,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Jo1 Ab",
+   "category": "Autoimmune diseases",
+   "price": 400.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Keratin Ab",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti LKM (Liver Kidney Microsomal",
+   "category": "Autoimmune diseases",
+   "price": 600.0,
+   "result_days": 5,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Anti MAG Antibodies IgG",
+   "category": "Autoimmune diseases",
+   "price": 2000.0,
+   "result_days": 30,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti MCV Abs.",
+   "category": "Autoimmune diseases",
+   "price": 1800.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Musk Abs (Muscle Specific",
+   "category": "Autoimmune diseases",
+   "price": 3600.0,
+   "result_days": 30,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Anti Ovarian antibodies IgG",
+   "category": "Autoimmune diseases",
+   "price": 1900.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Proteinase-3",
+   "category": "Autoimmune diseases",
+   "price": 550.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti striated muscle Abs",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Deamidated gliadin peptide",
+   "category": "Autoimmune diseases",
+   "price": 600.0,
+   "result_days": 7,
+   "collection": "2 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Gliadin IgA",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Gliadin IgG",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Gliadin IgM",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Histone Ab",
+   "category": "Autoimmune diseases",
+   "price": 550.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Mitochondrial Abs (AMA)",
+   "category": "Autoimmune diseases",
+   "price": 700.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Parietal Cell Abs (APCA)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 15,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-phospholipase A2 Abs",
+   "category": "Autoimmune diseases",
+   "price": 7000.0,
+   "result_days": 23,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-PLA2R (Anti phospholipase A2",
+   "category": "Autoimmune diseases",
+   "price": 3900.0,
+   "result_days": 30,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Anti-Reticulin Abs",
+   "category": "Autoimmune diseases",
+   "price": 350.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Ribosomal RNA",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-RNP Abs",
+   "category": "Autoimmune diseases",
+   "price": 850.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Scl 70 Abs",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Smith Abs",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 4,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Smooth muscle Abs (ASMA)",
+   "category": "Autoimmune diseases",
+   "price": 800.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Sperm Abs (IgG)",
+   "category": "Autoimmune diseases",
+   "price": 800.0,
+   "result_days": 3,
+   "collection": "1.0 ml semen or cervical mucus or serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-SSA (Ro) Abs",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-SSB (La) Abs",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aquoporin 4 (neuromyelitis optic",
+   "category": "Autoimmune diseases",
+   "price": 3960.0,
+   "result_days": 11,
+   "collection": "Frozen CSF",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Aquoporin 4 (neuromyelitis optic",
+   "category": "Autoimmune diseases",
+   "price": 5940.0,
+   "result_days": 7,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "ASCA (IgA)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 8,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ASCA (IgG)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ASOT(Anti-Streptolysin-O)(Quantit)",
+   "category": "Autoimmune diseases",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "B2-Glycoprotein Abs(IgG)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "B2-Glycoprotein Abs(IgM)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cow Milk (class)",
+   "category": "Autoimmune diseases",
+   "price": 1300.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ds-DNA (Anti ds-DNA Abs)",
+   "category": "Autoimmune diseases",
+   "price": 300.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Islet cell Ab",
+   "category": "Autoimmune diseases",
+   "price": 1800.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "NK Cells (natural Killer cells",
+   "category": "Autoimmune diseases",
+   "price": 1700.0,
+   "result_days": 0,
+   "collection": "5 ml Wblood / Edta refrigarted",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Platelet Antibodies (Direct)",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 7,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Platelet Antibodies (Indirect)",
+   "category": "Autoimmune diseases",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Soluble Liver Antigen (SLA-Ab)",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tissue transglutaminase Ab (IgA)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tissue transglutaminase Ab (IgG)",
+   "category": "Autoimmune diseases",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Von Willebrand Factor (VWF)",
+   "category": "Autoimmune diseases",
+   "price": 2500.0,
+   "result_days": 8,
+   "collection": "2 ml frozen. citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amino Acids in blood",
+   "category": "BLOOD GASES",
+   "price": 3300.0,
+   "result_days": 15,
+   "collection": "2.0 ml. Serum or plasma ( Lithium heparinized or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases",
+   "category": "BLOOD GASES",
+   "price": 1000.0,
+   "result_days": 1,
+   "collection": "2 ml anaerobic heparinized blood send immed.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases Base Excess",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases HCO3",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases pCO2",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases pH",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases pO2",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Gases TCO2",
+   "category": "BLOOD GASES",
+   "price": 0.0,
+   "result_days": 0,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood pH",
+   "category": "BLOOD GASES",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "2 ml anaerobic heparinized blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Osmotic fragility test",
+   "category": "BLOOD GASES",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "10 ml Heparin Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FBG",
+   "category": "Blood Glucose",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Plasma/floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "GLP-1 (Glucagon like peptide)",
+   "category": "Blood Glucose",
+   "price": 3000.0,
+   "result_days": 60,
+   "collection": "2.0 ml. frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 1 hr (100 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "2ml plasma/Fluride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 1 hr (50 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Plasma/floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 1 hr (75 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 0,
+   "collection": "Plasma/fluride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 2 hr (100 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Plasma/fluride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 2 hr (50 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Plasma/Floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose 2 hr (75 gm Glucose)",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 0,
+   "collection": "plasma floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose Tolerance 1 hr",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "plasma/floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose Tolerance 2 hrs",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "plasma/floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose Tolerance 1.5 hr",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Plasma/Floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose Tolerance Curve",
+   "category": "Blood Glucose",
+   "price": 420.0,
+   "result_days": 1,
+   "collection": "2ml plasma/Fluride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HbA1C",
+   "category": "Blood Glucose",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HOMA1-IR",
+   "category": "Blood Glucose",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PPBG",
+   "category": "Blood Glucose",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "2.0 ml serum or plasma floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "RBG",
+   "category": "Blood Glucose",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Plasma/Floride",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ABO",
+   "category": "Blood Group",
+   "price": 85.0,
+   "result_days": 1,
+   "collection": "Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Rh",
+   "category": "Blood Group",
+   "price": 90.0,
+   "result_days": 1,
+   "collection": "EDTA Plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Direct Coombs",
+   "category": "Blood Group",
+   "price": 280.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Indirect Coombs",
+   "category": "Blood Group",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Rh Antibody Titre (In direct",
+   "category": "Blood Group",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Hb (hemoglobin)",
+   "category": "Blood Picture",
+   "price": 130.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Hct",
+   "category": "Blood Picture",
+   "price": 130.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Hgb And Indices",
+   "category": "Blood Picture",
+   "price": 70.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Platelets",
+   "category": "Blood Picture",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "RBCs",
+   "category": "Blood Picture",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "WBCs",
+   "category": "Blood Picture",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "WBCs (Diff.)",
+   "category": "Blood Picture",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Beta Trace Protein",
+   "category": "Body Fluid",
+   "price": 3000.0,
+   "result_days": 15,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chloride (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Creatinine (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Gene Xpert - MTB/RIF",
+   "category": "Body Fluid",
+   "price": 3000.0,
+   "result_days": 5,
+   "collection": "Any biological fluid at least 2 ml",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LDH (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Total Protein (Body Fluid)",
+   "category": "Body Fluid",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Brain Natriuretic Peptide (BNP)",
+   "category": "Cardiac Profile",
+   "price": 1200.0,
+   "result_days": 8,
+   "collection": "2.0 ml. EDTA plasma - refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CK (MB)",
+   "category": "Cardiac Profile",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CK(MM)",
+   "category": "Cardiac Profile",
+   "price": 800.0,
+   "result_days": 3,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CPK (Total)",
+   "category": "Cardiac Profile",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CPK Isoenzymes",
+   "category": "Cardiac Profile",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Homocysteine",
+   "category": "Cardiac Profile",
+   "price": 1200.0,
+   "result_days": 2,
+   "collection": "Serum Or Plasma /Heparine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LDH",
+   "category": "Cardiac Profile",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Myoglobin in serum",
+   "category": "Cardiac Profile",
+   "price": 350.0,
+   "result_days": 6,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pro-Brain Natriuretic Peptide",
+   "category": "Cardiac Profile",
+   "price": 1500.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Troponin (I)",
+   "category": "Cardiac Profile",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "Serum Or Heparinized Plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Troponin (T) high sensitive",
+   "category": "Cardiac Profile",
+   "price": 600.0,
+   "result_days": 5,
+   "collection": "Serum Or Plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-thrombin III Abs",
+   "category": "Coagulation Profile",
+   "price": 800.0,
+   "result_days": 7,
+   "collection": "2.0 ml. frozen citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bleeding Time",
+   "category": "Coagulation Profile",
+   "price": 70.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C5 (Complement. C5)",
+   "category": "Coagulation Profile",
+   "price": 1600.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Clotting Time",
+   "category": "Coagulation Profile",
+   "price": 70.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Complement. (50%) CH50",
+   "category": "Coagulation Profile",
+   "price": 1100.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "D-dimer",
+   "category": "Coagulation Profile",
+   "price": 750.0,
+   "result_days": 1,
+   "collection": "2.0 ml. frozen citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor II (F, 2)",
+   "category": "Coagulation Profile",
+   "price": 1200.0,
+   "result_days": 15,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor IX (F. 9)",
+   "category": "Coagulation Profile",
+   "price": 1300.0,
+   "result_days": 10,
+   "collection": "2ml citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor V (F. 5)",
+   "category": "Coagulation Profile",
+   "price": 1300.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor VII (F. 7)",
+   "category": "Coagulation Profile",
+   "price": 1350.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor VIII (F. 8)",
+   "category": "Coagulation Profile",
+   "price": 1750.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor VIII Inhibitor",
+   "category": "Coagulation Profile",
+   "price": 1750.0,
+   "result_days": 3,
+   "collection": "2 ml citrated plasma platelet poor in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor X (F. 10)",
+   "category": "Coagulation Profile",
+   "price": 1450.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor XI (F. 11)",
+   "category": "Coagulation Profile",
+   "price": 1300.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor XII (F. 12)",
+   "category": "Coagulation Profile",
+   "price": 700.0,
+   "result_days": 10,
+   "collection": "2ml frozen citrated plasma platelet poor",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor XIII (F,13)",
+   "category": "Coagulation Profile",
+   "price": 1450.0,
+   "result_days": 10,
+   "collection": "2.0 ml. frozen citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fibrinogen Level",
+   "category": "Coagulation Profile",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "2.0 ml. frozen citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Platelet aggregation to ADP",
+   "category": "Coagulation Profile",
+   "price": 1600.0,
+   "result_days": 1,
+   "collection": "2 Tube Whole blood/EDTA and 6 Tube Whole blood/citrate",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Platelet aggregation to Ristocitin",
+   "category": "Coagulation Profile",
+   "price": 1600.0,
+   "result_days": 3,
+   "collection": "2 Tube Whole blood/EDTA and 6 Tube Whole blood/citrate",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PT",
+   "category": "Coagulation Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "Citrated Plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PTT",
+   "category": "Coagulation Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "Citrated Plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PTT after mixing studies",
+   "category": "Coagulation Profile",
+   "price": 200.0,
+   "result_days": 0,
+   "collection": "2.0 ml. citrated plasma 3.8%",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Thrombin Time (TT)",
+   "category": "Coagulation Profile",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.8 ml. blood on 0.2 ml Citrate and sent immediately frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Von Willebrand Factor (VWF) Conc",
+   "category": "Coagulation Profile",
+   "price": 2500.0,
+   "result_days": 8,
+   "collection": "2 ml frozen. citrated plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "AFP (CSF)",
+   "category": "CSF Chemistry Profile",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin (CSF)",
+   "category": "CSF Chemistry Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "CSF",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chloride (CL) in CSF",
+   "category": "CSF Chemistry Profile",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CSF examination (Pleural, Synovial)",
+   "category": "CSF Chemistry Profile",
+   "price": 850.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CSF Oligoclonal band",
+   "category": "CSF Chemistry Profile",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucose (CSF)",
+   "category": "CSF Chemistry Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LDH (CSF)",
+   "category": "CSF Chemistry Profile",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "CSF",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Magnesium (Mg) CSF",
+   "category": "CSF Chemistry Profile",
+   "price": 260.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Total Protein (CSF)",
+   "category": "CSF Chemistry Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anal Swab Examination",
+   "category": "Culture and Sensitivity",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ascitic Fluid Culture",
+   "category": "Culture and Sensitivity",
+   "price": 900.0,
+   "result_days": 4,
+   "collection": "Fluid, Ascitic Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ascitic Fluid Culture for Fungi",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Blood Culture",
+   "category": "Culture and Sensitivity",
+   "price": 600.0,
+   "result_days": 13,
+   "collection": "Special sterile bottles",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Body Fluid Culture",
+   "category": "Culture and Sensitivity",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "FLUID OR FILM",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bone marrow examination",
+   "category": "Culture and Sensitivity",
+   "price": 1000.0,
+   "result_days": 5,
+   "collection": "Bone Marrow",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Breast Discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swap of discharge",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Conjuntival Swab Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CSF Culture and Sensitivity",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fungus C/S",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 22,
+   "collection": "skin, nail , hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Gum Discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Left Ear Discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 350.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Left Eye discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 350.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nail Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "skin, nail scrap",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nasal Swab Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nasal Swab for MRSA",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "Nasal swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "POST-COITAL",
+   "category": "Culture and Sensitivity",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Prostatic Discharge Examination",
+   "category": "Culture and Sensitivity",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "prostatic secration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Prostatic Secreation Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pus Culture and Sensitivity",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab / wound",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pus From Wound Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab from inside wound",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Right Ear Discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Right Eye discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Semen Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "Semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Sputum Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "Sputum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Sputum Culture for AFB",
+   "category": "Culture and Sensitivity",
+   "price": 1200.0,
+   "result_days": 7,
+   "collection": "Sputum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Stool Culture",
+   "category": "Culture and Sensitivity",
+   "price": 500.0,
+   "result_days": 5,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Swab C&S",
+   "category": "Culture and Sensitivity",
+   "price": 500.0,
+   "result_days": 4,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Synovial Fluid Culture",
+   "category": "Culture and Sensitivity",
+   "price": 500.0,
+   "result_days": 5,
+   "collection": "Fluid, Synovial",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Synovial Fluid Examination",
+   "category": "Culture and Sensitivity",
+   "price": 900.0,
+   "result_days": 1,
+   "collection": "Fluid, Synovial",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TB Culture and Sensitivity",
+   "category": "Culture and Sensitivity",
+   "price": 1600.0,
+   "result_days": 60,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Throat Swab Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ulcer Swab C&S",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urethral Discharge Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "swap of discharge",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urine Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vaginal Swab Culture",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 4,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vulval Swab Exam. C&S",
+   "category": "Culture and Sensitivity",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ziehl Nielsen Stain (one slide)",
+   "category": "Culture and Sensitivity",
+   "price": 150.0,
+   "result_days": 2,
+   "collection": "FLUID OR FILM",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cyclosporine (Peak)",
+   "category": "Drugs monitoring",
+   "price": 900.0,
+   "result_days": 5,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cyclosporine (Random)",
+   "category": "Drugs monitoring",
+   "price": 900.0,
+   "result_days": 5,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cyclosporine (Trough)",
+   "category": "Drugs monitoring",
+   "price": 900.0,
+   "result_days": 5,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Depakine (Valporic) Random",
+   "category": "Drugs monitoring",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Depakine (Valporic) Trough",
+   "category": "Drugs monitoring",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Depakine (Valproic) peak",
+   "category": "Drugs monitoring",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Digoxin (Lanoxin)",
+   "category": "Drugs monitoring",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Everolimus(Certican)",
+   "category": "Drugs monitoring",
+   "price": 2200.0,
+   "result_days": 10,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lithium",
+   "category": "Drugs monitoring",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Methotrexate",
+   "category": "Drugs monitoring",
+   "price": 550.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Phenobarbitone",
+   "category": "Drugs monitoring",
+   "price": 250.0,
+   "result_days": 4,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Phenytoin (Epanutin, Dilantin)",
+   "category": "Drugs monitoring",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tacrolimus (FK506), Peak",
+   "category": "Drugs monitoring",
+   "price": 1600.0,
+   "result_days": 4,
+   "collection": "2.0 ml. EDTA blood refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tacrolimus (FK506), Random",
+   "category": "Drugs monitoring",
+   "price": 1600.0,
+   "result_days": 4,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tacrolimus (FK506), Trough",
+   "category": "Drugs monitoring",
+   "price": 1600.0,
+   "result_days": 4,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tegretol (Carbamazepine) Peak",
+   "category": "Drugs monitoring",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum or heparinized plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tegretol (Carbamazepine) Random",
+   "category": "Drugs monitoring",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tegretol (Carbamazepine) Trough",
+   "category": "Drugs monitoring",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Theophylline",
+   "category": "Drugs monitoring",
+   "price": 1200.0,
+   "result_days": 8,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vancomycin",
+   "category": "Drugs monitoring",
+   "price": 500.0,
+   "result_days": 7,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alcohol (In blood)",
+   "category": "Drugs Of Abuse",
+   "price": 1200.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated or 1 ml urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alcohol (In Urine)",
+   "category": "Drugs Of Abuse",
+   "price": 1200.0,
+   "result_days": 1,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amphetamine",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 2,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bango (Cannabinoids)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Barbtiurates",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Benzodiazeipines (Valium)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cannabinoids (Hashish, Banjo)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cocaine",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Codiene (Opiates)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cotonine(Nictoine metabolite)",
+   "category": "Drugs Of Abuse",
+   "price": 1450.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cotonine(Nictoine metabolite) in",
+   "category": "Drugs Of Abuse",
+   "price": 1450.0,
+   "result_days": 15,
+   "collection": "10 ml refrigerated morning urine sample , No preservative",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ecstasy",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Hashish (Cannabinoids)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Heroine (Opiates)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 0,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Marijuana (Cannabinoids)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Methadone",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Methamphetamine",
+   "category": "Drugs Of Abuse",
+   "price": 350.0,
+   "result_days": 2,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Morphin (Opiates)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nicotine (tobacco - smoking)",
+   "category": "Drugs Of Abuse",
+   "price": 500.0,
+   "result_days": 4,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Opiates (Heroine,codiene)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Phencyclidine(P.C.P)",
+   "category": "Drugs Of Abuse",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Propoxyphene (PPX)",
+   "category": "Drugs Of Abuse",
+   "price": 250.0,
+   "result_days": 0,
+   "collection": "Fresh urine ,avoid adulteration",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Toxicology panel",
+   "category": "Drugs Of Abuse",
+   "price": 2240.0,
+   "result_days": 5,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tramadol In urine",
+   "category": "Drugs Of Abuse",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tramadol in urine (Quantit)",
+   "category": "Drugs Of Abuse",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "5ml. fresh urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ESR",
+   "category": "Erythrocyte Sedimentation Rate",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "17-Keto steroids",
+   "category": "Fertility Hormones",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "AMH (Anti Mullerian Hormone)",
+   "category": "Fertility Hormones",
+   "price": 1300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Androstenedione",
+   "category": "Fertility Hormones",
+   "price": 1500.0,
+   "result_days": 4,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Basal FSH (LH-RH Stimulation)",
+   "category": "Fertility Hormones",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Basal LH (LH-RH Stimulation)",
+   "category": "Fertility Hormones",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chromosome Y microdeletions",
+   "category": "Fertility Hormones",
+   "price": 8000.0,
+   "result_days": 30,
+   "collection": "2.0 ml. EDTA blood refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "DHEA",
+   "category": "Fertility Hormones",
+   "price": 450.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "DHEA-S",
+   "category": "Fertility Hormones",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "DHT (Dihydrotestosterone)",
+   "category": "Fertility Hormones",
+   "price": 2500.0,
+   "result_days": 9,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "E1 (Estrone)",
+   "category": "Fertility Hormones",
+   "price": 1700.0,
+   "result_days": 15,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "E2 (Estradiol)",
+   "category": "Fertility Hormones",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "E3 (Estriol)",
+   "category": "Fertility Hormones",
+   "price": 650.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Erythropoitin (EPO) Ab",
+   "category": "Fertility Hormones",
+   "price": 1500.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Free testosterone index",
+   "category": "Fertility Hormones",
+   "price": 450.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FSH",
+   "category": "Fertility Hormones",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Inhibin A",
+   "category": "Fertility Hormones",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Inhibin B",
+   "category": "Fertility Hormones",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LH",
+   "category": "Fertility Hormones",
+   "price": 330.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Peak E2 (LH-RH Stimulation)",
+   "category": "Fertility Hormones",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Peak FSH (LH-RH Stimulation)",
+   "category": "Fertility Hormones",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Peak LH (LH-RH Stimulation)",
+   "category": "Fertility Hormones",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Progesterone",
+   "category": "Fertility Hormones",
+   "price": 330.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum day 21 peroid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Prolactin (PRL)",
+   "category": "Fertility Hormones",
+   "price": 330.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "SHBG",
+   "category": "Fertility Hormones",
+   "price": 1400.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Testosterone Free",
+   "category": "Fertility Hormones",
+   "price": 500.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Testosterone Total",
+   "category": "Fertility Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "(MTHFR) gene mutation",
+   "category": "GENETICS UNIT",
+   "price": 4500.0,
+   "result_days": 10,
+   "collection": "5.0 ml. EDTA blood refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Babymap (Newborn Screening)",
+   "category": "GENETICS UNIT",
+   "price": 30000.0,
+   "result_days": 30,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calreticulin Mutation CALR mutation",
+   "category": "GENETICS UNIT",
+   "price": 5100.0,
+   "result_days": 12,
+   "collection": "3 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chromosomal Micrarray Analysis",
+   "category": "GENETICS UNIT",
+   "price": 30000.0,
+   "result_days": 30,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cystic fibrosis (CFTR gene study)",
+   "category": "GENETICS UNIT",
+   "price": 12000.0,
+   "result_days": 12,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Double markers",
+   "category": "GENETICS UNIT",
+   "price": 2300.0,
+   "result_days": 12,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Extended metabolic screening",
+   "category": "GENETICS UNIT",
+   "price": 3000.0,
+   "result_days": 21,
+   "collection": "3.0 ml. EDTA blood refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Factor V (Leiden gene study)",
+   "category": "GENETICS UNIT",
+   "price": 1850.0,
+   "result_days": 10,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH Choromosome",
+   "category": "GENETICS UNIT",
+   "price": 2600.0,
+   "result_days": 0,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH del 11 q",
+   "category": "GENETICS UNIT",
+   "price": 4000.0,
+   "result_days": 30,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH del 13 q",
+   "category": "GENETICS UNIT",
+   "price": 4000.0,
+   "result_days": 30,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH del 17 p",
+   "category": "GENETICS UNIT",
+   "price": 5000.0,
+   "result_days": 30,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH for (11,14) q",
+   "category": "GENETICS UNIT",
+   "price": 4500.0,
+   "result_days": 0,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH for 5 q",
+   "category": "GENETICS UNIT",
+   "price": 4500.0,
+   "result_days": 0,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FISH for 7 q",
+   "category": "GENETICS UNIT",
+   "price": 4500.0,
+   "result_days": 0,
+   "collection": "2 tubes Heparinized Blood + 2 tubes EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Flu Respiratory Panel",
+   "category": "GENETICS UNIT",
+   "price": 2500.0,
+   "result_days": 3,
+   "collection": "Nasal Swab or Nasopharyngeal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Huntington chorea PCR",
+   "category": "GENETICS UNIT",
+   "price": 35000.0,
+   "result_days": 20,
+   "collection": "3 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Islet Antigen 2 Ab (IA2)",
+   "category": "GENETICS UNIT",
+   "price": 2800.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Match my genome",
+   "category": "GENETICS UNIT",
+   "price": 60000.0,
+   "result_days": 60,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "MYELOPROLIFERATIVE MPL",
+   "category": "GENETICS UNIT",
+   "price": 5500.0,
+   "result_days": 12,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Non Invasive prenatal screening",
+   "category": "GENETICS UNIT",
+   "price": 23000.0,
+   "result_days": 30,
+   "collection": "Maternal Blood (Streck tube)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Philadelphia Chromosome PCR",
+   "category": "GENETICS UNIT",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Prothrombin Mutation (factor II",
+   "category": "GENETICS UNIT",
+   "price": 1800.0,
+   "result_days": 10,
+   "collection": "2 ml . blood / Edta . refrigerated",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Quadruple markers",
+   "category": "GENETICS UNIT",
+   "price": 7000.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Respiratory Panel (bacterial only)",
+   "category": "GENETICS UNIT",
+   "price": 3000.0,
+   "result_days": 3,
+   "collection": "Nasal Swab or Nasopharyngeal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Respiratory Panel (Viral only)",
+   "category": "GENETICS UNIT",
+   "price": 5000.0,
+   "result_days": 3,
+   "collection": "Nasal Swab or Nasopharyngeal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Respiratory Panel by PCR",
+   "category": "GENETICS UNIT",
+   "price": 6500.0,
+   "result_days": 3,
+   "collection": "Nasal Swab or Nasopharyngeal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Thrombophilia gene Profile",
+   "category": "GENETICS UNIT",
+   "price": 6500.0,
+   "result_days": 10,
+   "collection": "1.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Triple markers",
+   "category": "GENETICS UNIT",
+   "price": 1700.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Whole exome sequencing (WES)",
+   "category": "GENETICS UNIT",
+   "price": 30000.0,
+   "result_days": 30,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Growth hormone after 0.5 hr",
+   "category": "GH stimulation test",
+   "price": 450.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Growth hormone after 1 hr",
+   "category": "GH stimulation test",
+   "price": 450.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Growth hormone after 1.5 hrs",
+   "category": "GH stimulation test",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Growth hormone after 2 hrs",
+   "category": "GH stimulation test",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Iodines in serum",
+   "category": "Heavy Metals",
+   "price": 400.0,
+   "result_days": 20,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Manganese",
+   "category": "Heavy Metals",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mercury (blood)",
+   "category": "Heavy Metals",
+   "price": 1500.0,
+   "result_days": 12,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Acidified glycerol lysis test",
+   "category": "HEMATOLOGY",
+   "price": 300.0,
+   "result_days": 3,
+   "collection": "1 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CBC",
+   "category": "HEMATOLOGY",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cross matching",
+   "category": "HEMATOLOGY",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum or plasma (heparinized or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cross matching (including viral",
+   "category": "HEMATOLOGY",
+   "price": 360.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Eosin -5- maleimide binding test",
+   "category": "HEMATOLOGY",
+   "price": 1700.0,
+   "result_days": 10,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fecal Immunochemical Test (FIT)",
+   "category": "HEMATOLOGY",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "Fresh stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fibro test/Acti test",
+   "category": "HEMATOLOGY",
+   "price": 4000.0,
+   "result_days": 7,
+   "collection": "5 ml fasting serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Folic acid (RBCs)",
+   "category": "HEMATOLOGY",
+   "price": 1100.0,
+   "result_days": 7,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "G6PD (Qualitative)",
+   "category": "HEMATOLOGY",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "G6PD (Quantitative)",
+   "category": "HEMATOLOGY",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LE cell",
+   "category": "HEMATOLOGY",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Natural killer cells Funcation",
+   "category": "HEMATOLOGY",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "5 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Occult Blood In Stool (FOB)",
+   "category": "HEMATOLOGY",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "Fresh stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Procalcitonin (PCT)",
+   "category": "HEMATOLOGY",
+   "price": 2500.0,
+   "result_days": 3,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PRP",
+   "category": "HEMATOLOGY",
+   "price": 350.0,
+   "result_days": 0,
+   "collection": "PRP TUBE",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PRP 1",
+   "category": "HEMATOLOGY",
+   "price": 350.0,
+   "result_days": 0,
+   "collection": "PRP TUBE",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Retics",
+   "category": "HEMATOLOGY",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HB-A1(Hemoglobin A1",
+   "category": "Hemoglobin Electrophoresis",
+   "price": 940.0,
+   "result_days": 7,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Hemoglobin electrophoresis by",
+   "category": "Hemoglobin Electrophoresis",
+   "price": 600.0,
+   "result_days": 7,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Hemoglobin electrophoresis by",
+   "category": "Hemoglobin Electrophoresis",
+   "price": 4000.0,
+   "result_days": 25,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HAV IgG Ab",
+   "category": "Hepatitis Markers",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HAV IgM Ab",
+   "category": "Hepatitis Markers",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBc IgG",
+   "category": "Hepatitis Markers",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBc IgM Ab (Hepatitis B core )",
+   "category": "Hepatitis Markers",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum or plasma (heparinized ,sod. Citrate,or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBe Ab",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBe Ag",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBs Ab",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum or plasma (heparinized or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBs Ab (Quanti)",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBs Ag",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV IgG",
+   "category": "Hepatitis Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV lgM",
+   "category": "Hepatitis Markers",
+   "price": 750.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HDV Abs (total)",
+   "category": "Hepatitis Markers",
+   "price": 1200.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HDV IgG",
+   "category": "Hepatitis Markers",
+   "price": 1200.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HDV IgM",
+   "category": "Hepatitis Markers",
+   "price": 1200.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HEV Ab IgG",
+   "category": "Hepatitis Markers",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HEV Ab IgM",
+   "category": "Hepatitis Markers",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HOMA2-%B",
+   "category": "HOMA2",
+   "price": 0.0,
+   "result_days": 0,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HOMA2-%S",
+   "category": "HOMA2",
+   "price": 0.0,
+   "result_days": 0,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HOMA2-IR",
+   "category": "HOMA2",
+   "price": 0.0,
+   "result_days": 0,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "QUICKI",
+   "category": "HOMA2",
+   "price": 0.0,
+   "result_days": 0,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Asperagillus fumigatus abs",
+   "category": "Immunoglobulins",
+   "price": 2000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C2 (Complement 2)",
+   "category": "Immunoglobulins",
+   "price": 1700.0,
+   "result_days": 10,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C3 (Complement. C3)",
+   "category": "Immunoglobulins",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C4 (Complement. C4)",
+   "category": "Immunoglobulins",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Complement Level C1q",
+   "category": "Immunoglobulins",
+   "price": 1500.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Complement Level CH100",
+   "category": "Immunoglobulins",
+   "price": 1100.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ENA Profile",
+   "category": "Immunoglobulins",
+   "price": 3000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Food print IgE (20 test)",
+   "category": "Immunoglobulins",
+   "price": 3300.0,
+   "result_days": 3,
+   "collection": "3 ml serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Food print IgE (30 test)",
+   "category": "Immunoglobulins",
+   "price": 5500.0,
+   "result_days": 3,
+   "collection": "3 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Food print IgG (220 test)",
+   "category": "Immunoglobulins",
+   "price": 12500.0,
+   "result_days": 11,
+   "collection": "3 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Food print IgG (60 test)",
+   "category": "Immunoglobulins",
+   "price": 8500.0,
+   "result_days": 10,
+   "collection": "3 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Haptoglobin",
+   "category": "Immunoglobulins",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgA (Immunoglobulin A)",
+   "category": "Immunoglobulins",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgD (Immunoglobulin D)",
+   "category": "Immunoglobulins",
+   "price": 1200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgE (Total)",
+   "category": "Immunoglobulins",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgG (Immunoglobulin G)",
+   "category": "Immunoglobulins",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgG Index CSF",
+   "category": "Immunoglobulins",
+   "price": 2000.0,
+   "result_days": 0,
+   "collection": "CSF",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgG4",
+   "category": "Immunoglobulins",
+   "price": 1500.0,
+   "result_days": 0,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IgM (Immunoglobulin M)",
+   "category": "Immunoglobulins",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Immunofixation Electrophoresis in",
+   "category": "Immunoglobulins",
+   "price": 3000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated + 10 ml urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Immunofixation Electrophoresis in",
+   "category": "Immunoglobulins",
+   "price": 3000.0,
+   "result_days": 10,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C1 Esterase inhibitor",
+   "category": "IMMUNOLOGY",
+   "price": 1350.0,
+   "result_days": 10,
+   "collection": "2.0 ml. EDTA plasma - refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cholinesterase",
+   "category": "IMMUNOLOGY",
+   "price": 800.0,
+   "result_days": 3,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ENA Profile (40 subtypes)",
+   "category": "IMMUNOLOGY",
+   "price": 4500.0,
+   "result_days": 7,
+   "collection": "2 ml serum/refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Filaria Abs",
+   "category": "IMMUNOLOGY",
+   "price": 1200.0,
+   "result_days": 10,
+   "collection": "2.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Interleukin-6",
+   "category": "IMMUNOLOGY",
+   "price": 2500.0,
+   "result_days": 7,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Liver Cytosol Antigen Abs.",
+   "category": "IMMUNOLOGY",
+   "price": 800.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TB Gold Quantiferon",
+   "category": "IMMUNOLOGY",
+   "price": 3800.0,
+   "result_days": 12,
+   "collection": "4 Tube of 3 ml Whole blood /Heparin",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Thiopurine methyl transferase",
+   "category": "IMMUNOLOGY",
+   "price": 5000.0,
+   "result_days": 21,
+   "collection": "5 ml W.blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tissue Polypeptide Anigen (TPA)",
+   "category": "IMMUNOLOGY",
+   "price": 1200.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Tissue Polypeptide Specific Anigen",
+   "category": "IMMUNOLOGY",
+   "price": 1200.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Kappa",
+   "category": "Immunophenotyping",
+   "price": 700.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Lambda",
+   "category": "Immunophenotyping",
+   "price": 700.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 10",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 103",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 11c",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 13",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 14",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 16",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 19",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 20",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 200",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 22",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 23",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 25",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 3",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 33",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 34",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 4",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 41",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 5",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 55",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 56",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 0,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 59",
+   "category": "Immunophenotyping",
+   "price": 1700.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 7",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 79a",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 79b",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD 8",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD16/CD56 Ratio",
+   "category": "Immunophenotyping",
+   "price": 2400.0,
+   "result_days": 5,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD38",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD4/CD8 Ratio",
+   "category": "Immunophenotyping",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CD56",
+   "category": "Immunophenotyping",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "5 ml whole blood /Edta refrigerted",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FMC-7",
+   "category": "Immunophenotyping",
+   "price": 600.0,
+   "result_days": 3,
+   "collection": "3 ml Whole blood/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "MPO",
+   "category": "Immunophenotyping",
+   "price": 700.0,
+   "result_days": 3,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ferritin",
+   "category": "Iron Profile",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Iron (Serum)",
+   "category": "Iron Profile",
+   "price": 320.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Serum Transferrin",
+   "category": "Iron Profile",
+   "price": 1400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TIBC",
+   "category": "Iron Profile",
+   "price": 440.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Transferrin Saturation",
+   "category": "Iron Profile",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin / creatinine ratio",
+   "category": "Kidney Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BUN",
+   "category": "Kidney Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ca++",
+   "category": "Kidney Profile",
+   "price": 220.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calcium (Total)",
+   "category": "Kidney Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Creatinine (Serum)",
+   "category": "Kidney Profile",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cystatin C",
+   "category": "Kidney Profile",
+   "price": 1500.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cystatin C in urine",
+   "category": "Kidney Profile",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "5ml. fresh urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "eGFR (Glomerular filtration rate)",
+   "category": "Kidney Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "K (Potassium)",
+   "category": "Kidney Profile",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Magnesium (Mg) serum",
+   "category": "Kidney Profile",
+   "price": 260.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Microalbuminuria",
+   "category": "Kidney Profile",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Na (Sodium)",
+   "category": "Kidney Profile",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PO4 (Phosphorus)",
+   "category": "Kidney Profile",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urea",
+   "category": "Kidney Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Uric Acid",
+   "category": "Kidney Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Apolipoprotein A1",
+   "category": "Lipid Profile",
+   "price": 1300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Apolipoprotein B",
+   "category": "Lipid Profile",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cholesterol",
+   "category": "Lipid Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HDL",
+   "category": "Lipid Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "LDL",
+   "category": "Lipid Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lipoprotein a",
+   "category": "Lipid Profile",
+   "price": 1300.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lipoprotein b",
+   "category": "Lipid Profile",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Triglycerides",
+   "category": "Lipid Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "VLDL",
+   "category": "Lipid Profile",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "5- Nucleotidase",
+   "category": "Liver Profile",
+   "price": 1300.0,
+   "result_days": 5,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "A/G Ratio",
+   "category": "Liver Profile",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Calculation",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin (ALB)",
+   "category": "Liver Profile",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alkaline Phosphatase (ALP)",
+   "category": "Liver Profile",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ALT (SGPT)",
+   "category": "Liver Profile",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "AST (SGOT)",
+   "category": "Liver Profile",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bilirubin Direct",
+   "category": "Liver Profile",
+   "price": 100.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bilirubin Indirect",
+   "category": "Liver Profile",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "Calculation",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bilirubin Total",
+   "category": "Liver Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "GGT (Gamma-glutamyl transferase)",
+   "category": "Liver Profile",
+   "price": 200.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Globulin",
+   "category": "Liver Profile",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Calculation",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Total Protein",
+   "category": "Liver Profile",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated. 6-8 hrs.fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-B51 by PCR",
+   "category": "Molecular Biology",
+   "price": 2500.0,
+   "result_days": 7,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CMV DNA by PCR (Qualit)",
+   "category": "Molecular Biology",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "2ml plasma/Edta",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CMV DNA by PCR (Quanti)",
+   "category": "Molecular Biology",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "5 ml Edta blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Diarrhea Panel (bacterial panel)",
+   "category": "Molecular Biology",
+   "price": 3500.0,
+   "result_days": 3,
+   "collection": "Stool ot rectal swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Diarrhea Panel (Parasitic panel)",
+   "category": "Molecular Biology",
+   "price": 2500.0,
+   "result_days": 3,
+   "collection": "Stool ot rectal swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Diarrhea Panel (Viral panel)",
+   "category": "Molecular Biology",
+   "price": 2500.0,
+   "result_days": 3,
+   "collection": "Stool ot rectal swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Duchenne muscle dystrophy",
+   "category": "Molecular Biology",
+   "price": 2800.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Epstein Barr virus (EBV) by pcr",
+   "category": "Molecular Biology",
+   "price": 1500.0,
+   "result_days": 5,
+   "collection": "2ml plasma/Edta",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FMF (MEFV Gene Mutation) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 0,
+   "collection": "5 ml Whole blood / EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FMF by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FMF Gene Mutation",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fragile X chromosome by PCR",
+   "category": "Molecular Biology",
+   "price": 6000.0,
+   "result_days": 20,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBV - DNA (Qualitative) by PCR",
+   "category": "Molecular Biology",
+   "price": 2000.0,
+   "result_days": 3,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HBV - DNA (Quantitative) by PCR",
+   "category": "Molecular Biology",
+   "price": 2000.0,
+   "result_days": 3,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV - RNA (Qualitative) by PCR",
+   "category": "Molecular Biology",
+   "price": 1500.0,
+   "result_days": 3,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV - RNA (Quantitative) by PCR",
+   "category": "Molecular Biology",
+   "price": 1500.0,
+   "result_days": 3,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV genotyping",
+   "category": "Molecular Biology",
+   "price": 2800.0,
+   "result_days": 5,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HCV in liver biopsy by (ISH)",
+   "category": "Molecular Biology",
+   "price": 1000.0,
+   "result_days": 4,
+   "collection": "Liver biopsy on 10 % Formalin",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Herpes family Panel by PCR",
+   "category": "Molecular Biology",
+   "price": 3000.0,
+   "result_days": 3,
+   "collection": "Whole blood /EDTA or CSF",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HGV-RNA by PCR",
+   "category": "Molecular Biology",
+   "price": 1400.0,
+   "result_days": 15,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV DNA by PCR (Qualit)",
+   "category": "Molecular Biology",
+   "price": 5500.0,
+   "result_days": 2,
+   "collection": "2.0 ml. EDTA plasma - refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV by PCR (Qualit) spain",
+   "category": "Molecular Biology",
+   "price": 6000.0,
+   "result_days": 11,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV by PCR (Quantit) spain",
+   "category": "Molecular Biology",
+   "price": 6000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV by Western Blott",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV-1 DNA by PCR (Quantit)",
+   "category": "Molecular Biology",
+   "price": 6000.0,
+   "result_days": 2,
+   "collection": "2.0 ml. EDTA plasma - refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA B27 by PCR",
+   "category": "Molecular Biology",
+   "price": 2300.0,
+   "result_days": 7,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA B5",
+   "category": "Molecular Biology",
+   "price": 2300.0,
+   "result_days": 7,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA Class l (ABC) by PCR",
+   "category": "Molecular Biology",
+   "price": 10000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA Class ll (DQ) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA Class ll (DR) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "10 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-B51/B52 genotype",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 15,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-DQ2/HLA-DQ8",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "10 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-Typing class I (A) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-Typing class I (B) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HLA-Typing class I (C) by PCR",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "2 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HSV (I) DNA by PCR",
+   "category": "Molecular Biology",
+   "price": 1500.0,
+   "result_days": 3,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HSV (II) DNA by PCR",
+   "category": "Molecular Biology",
+   "price": 1500.0,
+   "result_days": 3,
+   "collection": "5 ml blood in vacutainer separated & rapidly, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Human Papilloma Virus (HPV)(28",
+   "category": "Molecular Biology",
+   "price": 3500.0,
+   "result_days": 5,
+   "collection": "Vaginal swab transport media",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Human Papilloma Virus 16 & 18",
+   "category": "Molecular Biology",
+   "price": 4000.0,
+   "result_days": 5,
+   "collection": "Vaginal swab transport media",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "karyotyping for amniocentesis",
+   "category": "Molecular Biology",
+   "price": 5000.0,
+   "result_days": 30,
+   "collection": "20 ml Amniotic fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Karyotyping of Products of",
+   "category": "Molecular Biology",
+   "price": 2200.0,
+   "result_days": 20,
+   "collection": "tissue cell , missed abortion",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Karyotyping study",
+   "category": "Molecular Biology",
+   "price": 1700.0,
+   "result_days": 30,
+   "collection": "5.0 ml. Heparin blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Karyotyping with high resolution",
+   "category": "Molecular Biology",
+   "price": 2300.0,
+   "result_days": 30,
+   "collection": "5.0 ml. Heparin blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lactose intolerance by PCR",
+   "category": "Molecular Biology",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Respiratory Syncytial Virus (RSV)",
+   "category": "Molecular Biology",
+   "price": 2500.0,
+   "result_days": 2,
+   "collection": "Nasal Swab or Nasopharyngeal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Salmonella typhi IgG",
+   "category": "Molecular Biology",
+   "price": 700.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Salmonella typhi IgM",
+   "category": "Molecular Biology",
+   "price": 700.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "STD Panel by PCR",
+   "category": "Molecular Biology",
+   "price": 5500.0,
+   "result_days": 4,
+   "collection": "Urine for male and Genital swab for female",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TB - DNA by PCR",
+   "category": "Molecular Biology",
+   "price": 2000.0,
+   "result_days": 4,
+   "collection": "3 ml EDTA plasma or any biological fluid (e.g. sputum - urine)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Triple test for HCV-RNA",
+   "category": "Molecular Biology",
+   "price": 2800.0,
+   "result_days": 10,
+   "collection": "5.0 ml serum and plasma edta",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vaginal Panel by PCR",
+   "category": "Molecular Biology",
+   "price": 3000.0,
+   "result_days": 4,
+   "collection": "Vaginal swab transport media",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aldolase",
+   "category": "Pancreas Hormones",
+   "price": 950.0,
+   "result_days": 7,
+   "collection": "2ml. frozen Serum in plastic tube frozen, avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amylase (Urine)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 5,
+   "collection": "24 hrs. Urine in alkalinized container",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amylase in (serum)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C-Peptide (Fasting)",
+   "category": "Pancreas Hormones",
+   "price": 900.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum or heparinized plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C-Peptide (Postprandial)",
+   "category": "Pancreas Hormones",
+   "price": 900.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum or heparinized plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C-Peptide (Random)",
+   "category": "Pancreas Hormones",
+   "price": 900.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "C-Peptide (Urine)",
+   "category": "Pancreas Hormones",
+   "price": 850.0,
+   "result_days": 1,
+   "collection": "24hr urine without preservative keeping the specimen refrigerated at",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fecal Pancreatic Elastase 1",
+   "category": "Pancreas Hormones",
+   "price": 3500.0,
+   "result_days": 8,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Gastrin",
+   "category": "Pancreas Hormones",
+   "price": 2400.0,
+   "result_days": 4,
+   "collection": "1.0 ml. fasting frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glucagon",
+   "category": "Pancreas Hormones",
+   "price": 2700.0,
+   "result_days": 20,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin (120 Min.)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin (180 Min.)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin (30 Min.)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin (60 Min.)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin (Fasting)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Insulin level (p.p)",
+   "category": "Pancreas Hormones",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lipase in serum",
+   "category": "Pancreas Hormones",
+   "price": 370.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Parathormone (PTH)",
+   "category": "Parathyroid Hormones",
+   "price": 430.0,
+   "result_days": 1,
+   "collection": "2.0 ml. EDTA plasma - refrigerated or frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BHCG (Quantitative)",
+   "category": "Pregnancy Tests",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pregnancy in serum Qualit.",
+   "category": "Pregnancy Tests",
+   "price": 170.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pregnancy in urine Qualit.",
+   "category": "Pregnancy Tests",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein electrophoresis",
+   "category": "Protein Electrophoresis",
+   "price": 750.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein Electrophoresis in Urine",
+   "category": "Protein Electrophoresis",
+   "price": 1800.0,
+   "result_days": 5,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alpha Glucosidase in semen",
+   "category": "Semen Examination",
+   "price": 1000.0,
+   "result_days": 10,
+   "collection": "Fresh semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Beta Galactosidase in semen",
+   "category": "Semen Examination",
+   "price": 1650.0,
+   "result_days": 5,
+   "collection": "Fresh semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fructose in semen",
+   "category": "Semen Examination",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "Fresh semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Semen Examination",
+   "category": "Semen Examination",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "Semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Semen peroxidase",
+   "category": "Semen Examination",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "Semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Sperm DNA fragmentation",
+   "category": "Semen Examination",
+   "price": 4660.0,
+   "result_days": 10,
+   "collection": "Fresh semen without contamination, sperm count > 1 mill.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Acid Phosphatase (Prostatic)",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1 ml Serum/ Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Acid Phosphatase (Total)",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ACID-FAST STAIN (ZN Film) 3",
+   "category": "Separate",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "Fluid/Sputum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Acrosin Activity",
+   "category": "Separate",
+   "price": 450.0,
+   "result_days": 6,
+   "collection": "Fresh semen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Adenosine Deaminase (ADA) in fluid",
+   "category": "Separate",
+   "price": 700.0,
+   "result_days": 7,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Adenosine Deaminase (ADA) in",
+   "category": "Separate",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Albumin (Urine)",
+   "category": "Separate",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alpha-1 antitrypsin in blood",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alpha-1 antitrypsin in stool",
+   "category": "Separate",
+   "price": 1200.0,
+   "result_days": 10,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Alpha-2 macroglobulin",
+   "category": "Separate",
+   "price": 1200.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ammonia",
+   "category": "Separate",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "EDTA frozen, heparinized plasma , avoid hemolysis",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amyloid A protein",
+   "category": "Separate",
+   "price": 2500.0,
+   "result_days": 5,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anal adhesive strip",
+   "category": "Separate",
+   "price": 300.0,
+   "result_days": 0,
+   "collection": "2 time at night strip adhesive from anal",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Angiotensin Converting Enz. (ACE)",
+   "category": "Separate",
+   "price": 1500.0,
+   "result_days": 5,
+   "collection": "2 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Adrenal Ab",
+   "category": "Separate",
+   "price": 1500.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Diuretic hormone (ADH)",
+   "category": "Separate",
+   "price": 2400.0,
+   "result_days": 10,
+   "collection": "2 ml Frozen plasma/EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Rabies Abs",
+   "category": "Separate",
+   "price": 2700.0,
+   "result_days": 15,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aspergillus Galactomannan Antigen",
+   "category": "Separate",
+   "price": 2000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bartonnella Henselae (Rochalimaea)",
+   "category": "Separate",
+   "price": 1060.0,
+   "result_days": 9,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bile Acids, serum",
+   "category": "Separate",
+   "price": 1700.0,
+   "result_days": 7,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bilharziasis Ag (urine)",
+   "category": "Separate",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "5ml. fresh urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bilharziasis Antigen (serum)",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Biotinidase Activity",
+   "category": "Separate",
+   "price": 1400.0,
+   "result_days": 30,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Body fluid Examination",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 1,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bone marrow Biobsy",
+   "category": "Separate",
+   "price": 2000.0,
+   "result_days": 15,
+   "collection": "Bone marrow Biobsy",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bone marrow Film: Consultation",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 0,
+   "collection": "Bone marrow Film: Consultation",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Borrelia Burgdorferi IgG Abs",
+   "category": "Separate",
+   "price": 1300.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Borrelia Burgdorferi IgM Abs",
+   "category": "Separate",
+   "price": 1300.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bronchial Lavage Examination C/S",
+   "category": "Separate",
+   "price": 450.0,
+   "result_days": 5,
+   "collection": "Bronchial Lavage",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bronchial Lavage Film For AFB",
+   "category": "Separate",
+   "price": 200.0,
+   "result_days": 2,
+   "collection": "Bronchial Lavage Film",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Brucella IgG",
+   "category": "Separate",
+   "price": 800.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Brucella IgM",
+   "category": "Separate",
+   "price": 700.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BUN/Creatinine ratio",
+   "category": "Separate",
+   "price": 220.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine or spontaneous urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calcium/creatinine ratio",
+   "category": "Separate",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calprotectin in stool (Qual)",
+   "category": "Separate",
+   "price": 1200.0,
+   "result_days": 2,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calprotectin in stool (Quant)",
+   "category": "Separate",
+   "price": 1750.0,
+   "result_days": 3,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Catecholamines Plasma",
+   "category": "Separate",
+   "price": 2600.0,
+   "result_days": 10,
+   "collection": "2.0 ml. frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ceruloplasmin",
+   "category": "Separate",
+   "price": 550.0,
+   "result_days": 3,
+   "collection": "Serum 2.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chlamydia lgM",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 0,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chlamydia pneumonia IgG",
+   "category": "Separate",
+   "price": 1500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chlamydia pneumonia IgM",
+   "category": "Separate",
+   "price": 1500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chlamydia Trachomatis IgG",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chlamydia Trachomatis IgM",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Clostridium difficile enterotoxin",
+   "category": "Separate",
+   "price": 1800.0,
+   "result_days": 2,
+   "collection": "stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Creatinine Clearance",
+   "category": "Separate",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum and 24hrs Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CRP",
+   "category": "Separate",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cryoglobulins",
+   "category": "Separate",
+   "price": 250.0,
+   "result_days": 2,
+   "collection": "2 ml serum on tube should be warmed before use donot refrigerate",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CSF -Cells",
+   "category": "Separate",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "2 ml csf fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cytology Examination",
+   "category": "Separate",
+   "price": 1300.0,
+   "result_days": 5,
+   "collection": "Fluid",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "DNA by sequencer",
+   "category": "Separate",
+   "price": 9000.0,
+   "result_days": 30,
+   "collection": "5 ml Whole blood / EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Dopamine Beta hydroxylase",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "EMA Binding test",
+   "category": "Separate",
+   "price": 3500.0,
+   "result_days": 0,
+   "collection": "2 tube Whole blood / EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Estrogen Receptors",
+   "category": "Separate",
+   "price": 2200.0,
+   "result_days": 15,
+   "collection": "Biobsy",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FFAs (Free fatty acid)",
+   "category": "Separate",
+   "price": 6500.0,
+   "result_days": 22,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Filaria Film",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "10 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Free light Kappa/Lambda ratio",
+   "category": "Separate",
+   "price": 2300.0,
+   "result_days": 4,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fructosamine",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Fungus examination by KOH",
+   "category": "Separate",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "skin. nail , hair or any part of body",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Galactose",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 3,
+   "collection": "1.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glycine CSF plus blood glycine",
+   "category": "Separate",
+   "price": 4000.0,
+   "result_days": 7,
+   "collection": "CSF + EDTA Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Glycine level",
+   "category": "Separate",
+   "price": 3000.0,
+   "result_days": 20,
+   "collection": "3 ml Whole blood /EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Growth Hormone (basal)",
+   "category": "Separate",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori Ag in Stool (Quanti)",
+   "category": "Separate",
+   "price": 650.0,
+   "result_days": 3,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori Line IgG",
+   "category": "Separate",
+   "price": 1750.0,
+   "result_days": 7,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "hs-CRP",
+   "category": "Separate",
+   "price": 350.0,
+   "result_days": 0,
+   "collection": "2 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IGF-1",
+   "category": "Separate",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IGFBP-3",
+   "category": "Separate",
+   "price": 2500.0,
+   "result_days": 7,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ketone Bodies in Blood",
+   "category": "Separate",
+   "price": 300.0,
+   "result_days": 0,
+   "collection": "2 ml serum or 2 ml Whole blood EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lactate in blood",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 5,
+   "collection": "2ml plasma/Edta",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lamotrigine",
+   "category": "Separate",
+   "price": 1570.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Leptin",
+   "category": "Separate",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Levetiracetam (kepra)",
+   "category": "Separate",
+   "price": 2020.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Link index parameter",
+   "category": "Separate",
+   "price": 1700.0,
+   "result_days": 7,
+   "collection": "1.0 ml serum + 2 ml frozen CSF",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lipid Electrophoresis",
+   "category": "Separate",
+   "price": 1200.0,
+   "result_days": 5,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Malaria Antigen (film)",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 2,
+   "collection": "2.0 ml EDTA blood + 4 Film from fresh blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Malaria IgG Ab",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 10,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mumps Abs(IgG)",
+   "category": "Separate",
+   "price": 1400.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Noradrenaline in urine",
+   "category": "Separate",
+   "price": 3000.0,
+   "result_days": 0,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL, Avoid coffee, tea etc before fast.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Organic acid (qualiti)",
+   "category": "Separate",
+   "price": 0.0,
+   "result_days": 35,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Organic acid in urine",
+   "category": "Separate",
+   "price": 3500.0,
+   "result_days": 22,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Osteocalcin Level",
+   "category": "Separate",
+   "price": 1700.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Oxalate (urine)",
+   "category": "Separate",
+   "price": 1600.0,
+   "result_days": 5,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Phenylalanine (PKU)",
+   "category": "Separate",
+   "price": 1500.0,
+   "result_days": 16,
+   "collection": "1.0 ml Frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Plasminogen",
+   "category": "Separate",
+   "price": 2200.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Plasminogen Activator inhibitor",
+   "category": "Separate",
+   "price": 2200.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein C Activity",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml frozen. citrated plasma platelet poor in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein S Activity",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 3,
+   "collection": "2 ml frozen. citrated plasma platelet poor in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein/creatinine ratio",
+   "category": "Separate",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "urine / random sample or 24 hrs sample",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pyruvate Kinase PK",
+   "category": "Separate",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Reducing Suger In Stool",
+   "category": "Separate",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Rota virus antigen",
+   "category": "Separate",
+   "price": 500.0,
+   "result_days": 1,
+   "collection": "Fresh stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "S.Bicarbonate (blood)",
+   "category": "Separate",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "2 ml anaerobic heparinized blood send immed.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Sickling test",
+   "category": "Separate",
+   "price": 400.0,
+   "result_days": 2,
+   "collection": "1.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Stone Analysis",
+   "category": "Separate",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "Stone",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Total Lipid",
+   "category": "Separate",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum 12 hours Fasting",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urate in Urine",
+   "category": "Separate",
+   "price": 550.0,
+   "result_days": 0,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urea Breath Test",
+   "category": "Separate",
+   "price": 2100.0,
+   "result_days": 3,
+   "collection": "Special test",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Uric Acid (Urine)",
+   "category": "Separate",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Uric acid/creatinine ratio",
+   "category": "Separate",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Brucella Test",
+   "category": "SEROLOGY",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori IgA (quantit)",
+   "category": "SEROLOGY",
+   "price": 560.0,
+   "result_days": 1,
+   "collection": "Serum 1.0 ml. Refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori IgG (qualiti)",
+   "category": "SEROLOGY",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori IgG (quantit)",
+   "category": "SEROLOGY",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori IgM (quantit)",
+   "category": "SEROLOGY",
+   "price": 700.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H.pylori Ag in Stool (Qualit)",
+   "category": "SEROLOGY",
+   "price": 560.0,
+   "result_days": 1,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "RF (Qualit)",
+   "category": "SEROLOGY",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "RF (Quantit)",
+   "category": "SEROLOGY",
+   "price": 280.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Widal Test",
+   "category": "SEROLOGY",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chloride (CL) in serum",
+   "category": "Serum Electrolytes",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Osmolality. (serum)",
+   "category": "Serum Electrolytes",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Stool Examination",
+   "category": "Stool Examination",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "11-Desoxycortisol",
+   "category": "Suprarenal Hormones",
+   "price": 1800.0,
+   "result_days": 20,
+   "collection": "serum/ Frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "17 OH Progesterone",
+   "category": "Suprarenal Hormones",
+   "price": 2200.0,
+   "result_days": 4,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "5-HIAA (hydroxyindoleacetic acid)",
+   "category": "Suprarenal Hormones",
+   "price": 1700.0,
+   "result_days": 7,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ACTH (AM)",
+   "category": "Suprarenal Hormones",
+   "price": 900.0,
+   "result_days": 2,
+   "collection": "Frozen plasma/EDTA in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ACTH (PM)",
+   "category": "Suprarenal Hormones",
+   "price": 900.0,
+   "result_days": 3,
+   "collection": "Frozen plasma/EDTA in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ACTH (Random)",
+   "category": "Suprarenal Hormones",
+   "price": 900.0,
+   "result_days": 2,
+   "collection": "Frozen plasma/EDTA in plastic tube",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "ACTH level after Inj.",
+   "category": "Suprarenal Hormones",
+   "price": 900.0,
+   "result_days": 1,
+   "collection": "1.0 ml Frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Adrenaline (Epinephrine)",
+   "category": "Suprarenal Hormones",
+   "price": 3000.0,
+   "result_days": 4,
+   "collection": "Frozen heparinized fasting plasma. Avoid coffee, tea etc before fast",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aldosterone",
+   "category": "Suprarenal Hormones",
+   "price": 2000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Catecholamines free fraction",
+   "category": "Suprarenal Hormones",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol (AM)",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum (9 AM)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol (PM)",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum (9 PM)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol (random)",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 0,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol (Urine)",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 4,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol level after Inj.",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cortisol level before Inj.",
+   "category": "Suprarenal Hormones",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Dopamine",
+   "category": "Suprarenal Hormones",
+   "price": 4000.0,
+   "result_days": 15,
+   "collection": "Frozen EDTA fasting plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Free metanephrine",
+   "category": "Suprarenal Hormones",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml plasma EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Free Normetanephrine",
+   "category": "Suprarenal Hormones",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2ml plasma/Edta",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ghrelin",
+   "category": "Suprarenal Hormones",
+   "price": 4400.0,
+   "result_days": 60,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Homovanillic acid (HVA)",
+   "category": "Suprarenal Hormones",
+   "price": 2700.0,
+   "result_days": 15,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Metanephrine in urine",
+   "category": "Suprarenal Hormones",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL, Avoid coffee, tea etc before fast.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Noradrenaline (Norepinephrine)",
+   "category": "Suprarenal Hormones",
+   "price": 3000.0,
+   "result_days": 4,
+   "collection": "Frozen heparinized fasting plasma. Avoid coffee, tea etc before fast",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Normetanephrine in urine",
+   "category": "Suprarenal Hormones",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL, Avoid coffee, tea etc before fast.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Plasma Renin",
+   "category": "Suprarenal Hormones",
+   "price": 2500.0,
+   "result_days": 18,
+   "collection": "1.0 ml Frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Serotonin",
+   "category": "Suprarenal Hormones",
+   "price": 3500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "VMA (Urine)",
+   "category": "Suprarenal Hormones",
+   "price": 2000.0,
+   "result_days": 1,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FTA- IgG Abs",
+   "category": "Syphilis Profile",
+   "price": 2000.0,
+   "result_days": 20,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FTA- IgM Abs",
+   "category": "Syphilis Profile",
+   "price": 2000.0,
+   "result_days": 20,
+   "collection": "3 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "RPR",
+   "category": "Syphilis Profile",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TPHA",
+   "category": "Syphilis Profile",
+   "price": 250.0,
+   "result_days": 8,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "VDRL",
+   "category": "Syphilis Profile",
+   "price": 250.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Microsomal/peroxidase Ab.",
+   "category": "Thyroid Hormones",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti Thyroid Antibodies",
+   "category": "Thyroid Hormones",
+   "price": 635.0,
+   "result_days": 2,
+   "collection": "2 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Anti-Thyroglobulin Abs",
+   "category": "Thyroid Hormones",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calcitonin",
+   "category": "Thyroid Hormones",
+   "price": 1800.0,
+   "result_days": 7,
+   "collection": "1.0 ml. frozen fasting serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FT3",
+   "category": "Thyroid Hormones",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FT4",
+   "category": "Thyroid Hormones",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "FTI (Free Thyroxin Index)",
+   "category": "Thyroid Hormones",
+   "price": 300.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PBI (Protein Bound Iodine)",
+   "category": "Thyroid Hormones",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Reverse T3 (rT3)",
+   "category": "Thyroid Hormones",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "T3 (Total)",
+   "category": "Thyroid Hormones",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "T3 Uptake",
+   "category": "Thyroid Hormones",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "T4 (Total)",
+   "category": "Thyroid Hormones",
+   "price": 270.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Thyroglobulin (Tg)",
+   "category": "Thyroid Hormones",
+   "price": 1000.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum or heparinized plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TSH",
+   "category": "Thyroid Hormones",
+   "price": 330.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "TSH Receptor Ab (Anti-TSHR)",
+   "category": "Thyroid Hormones",
+   "price": 2000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CMV IgG",
+   "category": "TORCH Screen",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CMV IgM",
+   "category": "TORCH Screen",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Epstein Barr virus (EBV - VCA",
+   "category": "TORCH Screen",
+   "price": 800.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": true
+  },
+  {
+   "name": "Epstein Barr virus (EBV- VCA (IgM))",
+   "category": "TORCH Screen",
+   "price": 650.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Herpes (I) IgG",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Herpes (I) IgM",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Herpes (II) IgG",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Herpes (II) IgM",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 2,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Rubella IgG",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Rubella IgM",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Toxo IgG",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Toxo IgM",
+   "category": "TORCH Screen",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Toxo IHA",
+   "category": "TORCH Screen",
+   "price": 120.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aluminium (blood)",
+   "category": "Trace Elements",
+   "price": 6000.0,
+   "result_days": 20,
+   "collection": "2.0 ml. heparinized plasma.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aluminium (Hair)",
+   "category": "Trace Elements",
+   "price": 2500.0,
+   "result_days": 15,
+   "collection": "5 gram of hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Aluminium (urine)",
+   "category": "Trace Elements",
+   "price": 6000.0,
+   "result_days": 20,
+   "collection": "Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Arsenic (blood)",
+   "category": "Trace Elements",
+   "price": 5000.0,
+   "result_days": 15,
+   "collection": "Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Arsenic (Hair)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 15,
+   "collection": "5 gram of hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Arsenic (urine)",
+   "category": "Trace Elements",
+   "price": 0.0,
+   "result_days": 1,
+   "collection": "urine / random sample or 24 hrs sample",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cadmium (blood)",
+   "category": "Trace Elements",
+   "price": 1400.0,
+   "result_days": 7,
+   "collection": "Heparinized Blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cadmium (urine)",
+   "category": "Trace Elements",
+   "price": 1400.0,
+   "result_days": 7,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chromium (blood)",
+   "category": "Trace Elements",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chromium (urine)",
+   "category": "Trace Elements",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cobalt (blood)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "5.0 ml. Heparin blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Cobalt (urine)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "24 hours urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Copper (blood)",
+   "category": "Trace Elements",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Copper (urine)",
+   "category": "Trace Elements",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "24 hrs. urine 10 ml 6 N. HCL",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "heavy metals (in hair)",
+   "category": "Trace Elements",
+   "price": 12000.0,
+   "result_days": 35,
+   "collection": "5 gram of hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lead (blood)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 15,
+   "collection": "5.0 ml. frozen EDTA plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lead (hair)",
+   "category": "Trace Elements",
+   "price": 2000.0,
+   "result_days": 20,
+   "collection": "5 gram of hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lead (urine)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 10,
+   "collection": "24 hours urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mercury (hair)",
+   "category": "Trace Elements",
+   "price": 1000.0,
+   "result_days": 15,
+   "collection": "5 gram of hair",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mercury (urine)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 12,
+   "collection": "urine / random sample or 24 hrs sample",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nickel (blood)",
+   "category": "Trace Elements",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "1.0 ml. frozen serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Nickel (urine)",
+   "category": "Trace Elements",
+   "price": 1200.0,
+   "result_days": 3,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Selenium (blood)",
+   "category": "Trace Elements",
+   "price": 5000.0,
+   "result_days": 9,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Selenium (urine)",
+   "category": "Trace Elements",
+   "price": 5000.0,
+   "result_days": 1,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Water Examination (Bacteriological)",
+   "category": "Trace Elements",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "Water for Examinatin",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Water Examination (chemical)",
+   "category": "Trace Elements",
+   "price": 1000.0,
+   "result_days": 7,
+   "collection": "Water for Examination",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Zinc (blood)",
+   "category": "Trace Elements",
+   "price": 550.0,
+   "result_days": 3,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Zinc (urine)",
+   "category": "Trace Elements",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "AFP",
+   "category": "Tumors Markers",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "B2 Microglobulin (Serum)",
+   "category": "Tumors Markers",
+   "price": 600.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "B2 Microglobulin (Urine)",
+   "category": "Tumors Markers",
+   "price": 1000.0,
+   "result_days": 1,
+   "collection": "10 ml refrigerated morning urine sample , No preservative",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bcl - 2",
+   "category": "Tumors Markers",
+   "price": 1000.0,
+   "result_days": 15,
+   "collection": "Biobsy",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BCR-ABL by FISH",
+   "category": "Tumors Markers",
+   "price": 1600.0,
+   "result_days": 15,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BCR-ABL by PCR",
+   "category": "Tumors Markers",
+   "price": 5000.0,
+   "result_days": 10,
+   "collection": "2.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BHCG (TUMOR MARKER)",
+   "category": "Tumors Markers",
+   "price": 400.0,
+   "result_days": 1,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "BRCA 1 ,2 gene mutation",
+   "category": "Tumors Markers",
+   "price": 19000.0,
+   "result_days": 35,
+   "collection": "4 tube Whole blood EDTA",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 125",
+   "category": "Tumors Markers",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 15.3",
+   "category": "Tumors Markers",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 19.9",
+   "category": "Tumors Markers",
+   "price": 650.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 27.29",
+   "category": "Tumors Markers",
+   "price": 5000.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 27.29 Antigen",
+   "category": "Tumors Markers",
+   "price": 4500.0,
+   "result_days": 5,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 50",
+   "category": "Tumors Markers",
+   "price": 4000.0,
+   "result_days": 10,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CA 72.4",
+   "category": "Tumors Markers",
+   "price": 4500.0,
+   "result_days": 10,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "CEA (Carcinoembryonic Antigen)",
+   "category": "Tumors Markers",
+   "price": 550.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "IGHV by Fish",
+   "category": "Tumors Markers",
+   "price": 4000.0,
+   "result_days": 30,
+   "collection": "2.0 ml. heparinized blood.",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Jak - 2 Exon 12 Mutation",
+   "category": "Tumors Markers",
+   "price": 2500.0,
+   "result_days": 20,
+   "collection": "1.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Jak - 2(V617F)",
+   "category": "Tumors Markers",
+   "price": 2500.0,
+   "result_days": 10,
+   "collection": "1.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Kappa light chain in serum",
+   "category": "Tumors Markers",
+   "price": 1700.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Kappa light chain in urine",
+   "category": "Tumors Markers",
+   "price": 1800.0,
+   "result_days": 2,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lambda Light Chain in serum",
+   "category": "Tumors Markers",
+   "price": 1300.0,
+   "result_days": 2,
+   "collection": "2 ml serum/ refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lambda Light Chain in urine",
+   "category": "Tumors Markers",
+   "price": 1600.0,
+   "result_days": 2,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "NSE",
+   "category": "Tumors Markers",
+   "price": 1500.0,
+   "result_days": 6,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pap Smear",
+   "category": "Tumors Markers",
+   "price": 1300.0,
+   "result_days": 5,
+   "collection": "swab or slides",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Pathological Examination",
+   "category": "Tumors Markers",
+   "price": 1700.0,
+   "result_days": 5,
+   "collection": "Biobsy",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PSA (Free)",
+   "category": "Tumors Markers",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PSA (Total)",
+   "category": "Tumors Markers",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "PSA Ratio",
+   "category": "Tumors Markers",
+   "price": 800.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Schebo test (M2-PK)",
+   "category": "Tumors Markers",
+   "price": 2500.0,
+   "result_days": 4,
+   "collection": "Stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urinary Bladder Cancer (UBC)",
+   "category": "Tumors Markers",
+   "price": 2000.0,
+   "result_days": 0,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Calcium (Ca) urine",
+   "category": "Urine Electrolytes",
+   "price": 220.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Chloride (CL) in urine",
+   "category": "Urine Electrolytes",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Citrate (urine)",
+   "category": "Urine Electrolytes",
+   "price": 1500.0,
+   "result_days": 7,
+   "collection": "24 hours urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Magnesium (Mg) in urine",
+   "category": "Urine Electrolytes",
+   "price": 260.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine or spontaneous urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Osmolality. (urine)",
+   "category": "Urine Electrolytes",
+   "price": 350.0,
+   "result_days": 1,
+   "collection": "5ml. fresh urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Phosphorus (Ph) urine",
+   "category": "Urine Electrolytes",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Potassium (k) urine",
+   "category": "Urine Electrolytes",
+   "price": 160.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Sodium (Na) urine",
+   "category": "Urine Electrolytes",
+   "price": 170.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Amino Acids in urine",
+   "category": "Urine Examination",
+   "price": 3500.0,
+   "result_days": 2,
+   "collection": "10 ml frozen urine sample , No preservative",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bence jones protein (Urine)",
+   "category": "Urine Examination",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Fresh morning urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Creatinine (urine)",
+   "category": "Urine Examination",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "24 hrs. Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Dysmorphic RBCs in urine",
+   "category": "Urine Examination",
+   "price": 300.0,
+   "result_days": 1,
+   "collection": "Fresh urine sample (50 ml)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Free light Kappa/Lambda in Urine",
+   "category": "Urine Examination",
+   "price": 3500.0,
+   "result_days": 7,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Protein in urine",
+   "category": "Urine Examination",
+   "price": 150.0,
+   "result_days": 1,
+   "collection": "24 hours urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "STROX in urine",
+   "category": "Urine Examination",
+   "price": 440.0,
+   "result_days": 3,
+   "collection": "urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Urine Examination",
+   "category": "Urine Examination",
+   "price": 120.0,
+   "result_days": 0,
+   "collection": "Urine",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Adeno Virus Ab",
+   "category": "Virology",
+   "price": 700.0,
+   "result_days": 0,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Bartonnella Henselae (Rochalimaea)",
+   "category": "Virology",
+   "price": 1060.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "EBV (IgG)",
+   "category": "Virology",
+   "price": 450.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "EBV (IgM)",
+   "category": "Virology",
+   "price": 450.0,
+   "result_days": 2,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "EBV- EBNA (IgG)",
+   "category": "Virology",
+   "price": 450.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "EBV- EBNA (IgM)",
+   "category": "Virology",
+   "price": 450.0,
+   "result_days": 3,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Entero Virus (Coxsackie A9) IgG",
+   "category": "Virology",
+   "price": 2000.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Entero Virus (Coxsackie A9) IgM",
+   "category": "Virology",
+   "price": 2000.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Entero Virus (Coxsackie B1-6) IgG",
+   "category": "Virology",
+   "price": 2000.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Entero Virus (Coxsackie B1-6) IgM",
+   "category": "Virology",
+   "price": 2000.0,
+   "result_days": 15,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "H1N1 by Real Time PCR",
+   "category": "Virology",
+   "price": 2500.0,
+   "result_days": 1,
+   "collection": "Nasal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV (I,II) Abs",
+   "category": "Virology",
+   "price": 450.0,
+   "result_days": 1,
+   "collection": "1.0 ml. Serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "HIV Combi Ag/Ab",
+   "category": "Virology",
+   "price": 500.0,
+   "result_days": 2,
+   "collection": "",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Human Papilloma Virus (IgG) HPV",
+   "category": "Virology",
+   "price": 4000.0,
+   "result_days": 9,
+   "collection": "2.0 ml serum or plasma",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Malaria IgM Ab",
+   "category": "Virology",
+   "price": 1600.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Measles IgG",
+   "category": "Virology",
+   "price": 1400.0,
+   "result_days": 8,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Measles IgM",
+   "category": "Virology",
+   "price": 1400.0,
+   "result_days": 8,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Mumps Abs(IgM)",
+   "category": "Virology",
+   "price": 1400.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Parvovirus B19 IgG",
+   "category": "Virology",
+   "price": 0.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Parvovirus B19 IgM",
+   "category": "Virology",
+   "price": 0.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Spike Corona IgG Abs",
+   "category": "Virology",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "1.0 ml serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Spike Corona IgM Abs",
+   "category": "Virology",
+   "price": 700.0,
+   "result_days": 0,
+   "collection": "1.0 ml serum",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Varicella Zoster (IgA)",
+   "category": "Virology",
+   "price": 1300.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Varicella Zoster (IgG)",
+   "category": "Virology",
+   "price": 1300.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Varicella Zoster (IgM)",
+   "category": "Virology",
+   "price": 1400.0,
+   "result_days": 10,
+   "collection": "2 ml serum, refrigerated",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Viral Ag (Rapid test)",
+   "category": "Virology",
+   "price": 700.0,
+   "result_days": 1,
+   "collection": "Nasal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Viral PCR-RNA (Qualitative)",
+   "category": "Virology",
+   "price": 1700.0,
+   "result_days": 1,
+   "collection": "Nasal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Viral PCR-RNA (Qualitative)",
+   "category": "Virology",
+   "price": 1500.0,
+   "result_days": 1,
+   "collection": "swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Viral PCR-RNA (Urgently)",
+   "category": "Virology",
+   "price": 2800.0,
+   "result_days": 0,
+   "collection": "Nasal Swab",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Ascorbic acid in plasma (vitamin c)",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 6,
+   "collection": "2.0 ml.Frozen plasma ( Lithium heparinized or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Biotin (Vitamin H/ B7 /B8)",
+   "category": "Vitamins",
+   "price": 8000.0,
+   "result_days": 20,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Folate (Folic Acid) serum",
+   "category": "Vitamins",
+   "price": 1200.0,
+   "result_days": 4,
+   "collection": "2.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Index Omega 3",
+   "category": "Vitamins",
+   "price": 7000.0,
+   "result_days": 35,
+   "collection": "Whole blood/EDTA 5 ml",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Lactoferrin",
+   "category": "Vitamins",
+   "price": 2200.0,
+   "result_days": 15,
+   "collection": "Fresh stool",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin A",
+   "category": "Vitamins",
+   "price": 4500.0,
+   "result_days": 17,
+   "collection": "1.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B1",
+   "category": "Vitamins",
+   "price": 7000.0,
+   "result_days": 20,
+   "collection": "3.0 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B12",
+   "category": "Vitamins",
+   "price": 1500.0,
+   "result_days": 1,
+   "collection": "1.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B2",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 10,
+   "collection": "2 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B3",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 18,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B5",
+   "category": "Vitamins",
+   "price": 8000.0,
+   "result_days": 35,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin B6",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 30,
+   "collection": "5 ml EDTA blood",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin C",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 17,
+   "collection": "2.0 ml.Frozen plasma ( Lithium heparinized or EDTA)",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin D2 (1,25 Dihydroxy)",
+   "category": "Vitamins",
+   "price": 2000.0,
+   "result_days": 10,
+   "collection": "4.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin D3(25 Hydroxy Cholecal.)",
+   "category": "Vitamins",
+   "price": 1000.0,
+   "result_days": 2,
+   "collection": "1.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin E",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 10,
+   "collection": "1.0 ml. frozen serum protected from light",
+   "name_cut_in_pdf": false
+  },
+  {
+   "name": "Vitamin K",
+   "category": "Vitamins",
+   "price": 6000.0,
+   "result_days": 12,
+   "collection": "2 ml serum, frozen",
+   "name_cut_in_pdf": false
+  }
+ ]
+}
