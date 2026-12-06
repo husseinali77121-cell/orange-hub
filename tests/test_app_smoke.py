@@ -24,13 +24,26 @@ def test_wrong_password_then_login_and_all_pages():
     at.text_input[0].input("hussein"); at.text_input[1].input("pw"); at.button[0].click().run()
     assert not at.exception
     pages = at.sidebar.radio[0].options
-    assert pages == ["لوحة النهارده", "مراجعة التقارير", "قائمة الأسعار", "البرامج", "حالة الربط"]
+    assert pages == ["لوحة النهارده", "مراجعة التقارير", "طلبات الأطباء", "متابعة السكر", "قائمة الأسعار", "البرامج",
+                     "تقرير التحويلات الشهري", "حالة الربط"]
     for p in pages:
         at.sidebar.radio[0].set_value(p).run()
         assert not at.exception, p
     at.sidebar.radio[0].set_value("قائمة الأسعار").run()
     at.text_input[0].input("cbc").run()
     assert not at.exception and len(at.dataframe[0].value) >= 1
+
+
+def test_doctor_sees_only_portal_pages():
+    at = _app()
+    at.secrets["users"] = {"dr": {"name": "د. سامي", "role": "doctor", "clinic": "عيادة سامي",
+                                  "password_hash": hash_password("pw", iterations=1000)}}
+    at.run()
+    at.text_input[0].input("dr"); at.text_input[1].input("pw"); at.button[0].click().run()
+    assert at.sidebar.radio[0].options == ["طلب تحاليل", "طلباتي والنتايج", "تقريري الشهري"]
+    for p in at.sidebar.radio[0].options:
+        at.sidebar.radio[0].set_value(p).run()
+        assert not at.exception, p
 
 
 def test_report_review_flow_in_the_app(monkeypatch):

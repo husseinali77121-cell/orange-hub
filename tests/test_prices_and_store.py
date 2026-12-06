@@ -71,3 +71,25 @@ def test_repo_needs_config_and_reports_errors():
             return FakeResp(500)
     with pytest.raises(GitHubError):
         Repo("t", "o/r", session=Bad()).read("x.json")
+
+
+def test_pdf_bytes_roundtrip():
+    class Bin(FakeHTTP):
+        def get(self, url, headers=None, params=None, timeout=None):
+            path = url.split("/contents/")[1]
+            if path not in self.files:
+                return FakeResp(404)
+            return FakeResp(200, {"sha": self.files[path][1], "content": self.files[path][0]})
+
+        def put(self, url, headers=None, json=None, timeout=None):
+            path = url.split("/contents/")[1]
+            if json.get("sha") != self.files.get(path, (None, None))[1]:
+                return FakeResp(409)
+            self.n += 1
+            self.files[path] = (json["content"], f"s{self.n}")
+            return FakeResp(201, {"content": {"sha": f"s{self.n}"}})
+    r = Repo("t", "o/r", session=Bin())
+    assert r.read_bytes("results/x.pdf") is None
+    r.write_bytes("results/x.pdf", b"%PDF-1", "m")
+    r.write_bytes("results/x.pdf", b"%PDF-2", "m")  # replace keeps working (sends the sha)
+    assert r.read_bytes("results/x.pdf") == b"%PDF-2"
