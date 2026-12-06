@@ -18,8 +18,9 @@ GLYCEMIC_TESTS = ("FBG", "PPBG", "HbA1C")
 YES, NO, UNKNOWN = "نعم، مريض سكر", "لا", "مش عارف"
 ANSWERS = (YES, NO, UNKNOWN)
 PATH = "followup/diabetes.json"
-# Guess, change if the lab wants another interval: a known diabetic repeats HbA1c every 3 months.
+# Same rule as the home-visit program: back in 90 days after an HbA1c, 30 days after FBG / 2hPP only.
 HBA1C_EVERY_DAYS = 90
+SUGAR_ONLY_EVERY_DAYS = 30
 # Diagnostic cut-offs (ADA): FBG >= 126 mg/dl, 2hPP >= 200 mg/dl, HbA1c >= 6.5 %.
 HIGH = {"fbg": 126.0, "pp": 200.0, "hba1c": 6.5}
 HBA1C_TARGET = 7.0  # usual target for a known diabetic
@@ -56,8 +57,12 @@ def phone_key(phone: str) -> str:
     return d
 
 
+def interval_days(tests) -> int:
+    return HBA1C_EVERY_DAYS if "HbA1C" in (tests or []) else SUGAR_ONLY_EVERY_DAYS
+
+
 def register(data: dict | None, *, name: str, phone: str, doctor: str = "", branch: str = "",
-             source: str, ref: str, now: datetime) -> dict:
+             source: str, ref: str, now: datetime, tests=None) -> dict:
     """Adds the patient (or just one more source line if they are already there). Safe to call twice."""
     data = data or {}
     pts = data.setdefault("patients", {})
@@ -65,7 +70,8 @@ def register(data: dict | None, *, name: str, phone: str, doctor: str = "", bran
     if not key:
         raise DiabetesRuleError("مفيش رقم تليفون للمريض")
     p = pts.setdefault(key, {"name": name.strip(), "phone": key, "doctor": doctor, "branch": branch,
-                             "first_seen": now.date().isoformat(), "sources": [], "readings": [], "active": True})
+                             "first_seen": now.date().isoformat(), "sources": [], "readings": [], "active": True,
+                             "first_due": (now.date() + timedelta(days=interval_days(tests or ["HbA1C"]))).isoformat()})
     if doctor and not p.get("doctor"):
         p["doctor"] = doctor
     if not any(s.get("ref") == ref for s in p["sources"]):
@@ -118,10 +124,15 @@ def last(p: dict, field: str):
 
 
 def next_due(p: dict) -> date:
-    """Next HbA1c: 90 days after the last HbA1c, else 90 days after joining the list."""
-    _, d = last(p, "hba1c")
-    base = date.fromisoformat(d or p["first_seen"])
-    return base + timedelta(days=HBA1C_EVERY_DAYS)
+    """Next check: 90 days after a reading with HbA1c, 30 after a FBG / 2hPP-only reading,
+    else the due date set when the patient joined (by the tests of that visit)."""
+    if p.get("readings"):
+        r = p["readings"][-1]
+        days = HBA1C_EVERY_DAYS if r.get("hba1c") is not None else SUGAR_ONLY_EVERY_DAYS
+        return date.fromisoformat(r["date"]) + timedelta(days=days)
+    if p.get("first_due"):
+        return date.fromisoformat(p["first_due"])
+    return date.fromisoformat(p["first_seen"]) + timedelta(days=HBA1C_EVERY_DAYS)
 
 
 def flag(field: str, v) -> str:

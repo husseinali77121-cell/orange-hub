@@ -52,8 +52,12 @@ def test_register_readings_and_due():
     assert D.due_list(data, date(2027, 2, 20)) == []
     due = D.due_list(data, date(2027, 3, 5))
     assert due[0]["due"] == "2027-03-01" and due[0]["late_days"] == 4
+    D.add_reading(data, "01099998888", day=date(2027, 3, 1), by="t", fbg="130")  # sugar only -> 30 days
+    assert D.next_due(p) == date(2027, 3, 31)
+    only_fbg = D.register(None, name="ب", phone="01055556666", source="s", ref="o2", now=NOW, tests=["FBG"])
+    assert D.next_due(only_fbg["patients"]["01055556666"]) == date(2027, 1, 6)
     D.stop(data, "01099998888", "بيتابع بره", "t", NOW)
-    assert D.due_list(data, date(2027, 3, 5)) == []
+    assert D.due_list(data, date(2027, 4, 5)) == []
 
 
 def test_order_rules_and_monthly_summary():

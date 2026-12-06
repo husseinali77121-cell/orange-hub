@@ -373,7 +373,7 @@ def _follow_diabetic(rec: dict, source: str, ref: str):
         return
     reports_repo().update(D.PATH, lambda data: D.register(
         data, name=rec["patient_name"], phone=rec.get("phone", ""), doctor=rec.get("doctor_name", ""),
-        branch=rec.get("branch", ""), source=source, ref=ref, now=now_cairo()),
+        branch=rec.get("branch", ""), source=source, ref=ref, now=now_cairo(), tests=rec.get("tests")),
         f"diabetes follow-up: {rec['patient_name']}", {"patients": {}})
 
 
@@ -599,7 +599,8 @@ def page_referrals_month(user: User, today: date):
 
 def page_diabetes(user: User, today: date):
     st.header("🩸 متابعة مرضى السكر")
-    st.caption(f"أي مريض اتسأل «مريض سكر؟» وقال نعم بيدخل هنا. HbA1c الجاي بعد {D.HBA1C_EVERY_DAYS} يوم من آخر واحد.")
+    st.caption(f"أي مريض اتسأل «مريض سكر؟» وقال نعم بيدخل هنا. الميعاد الجاي: {D.HBA1C_EVERY_DAYS} يوم بعد HbA1c، "
+               f"و{D.SUGAR_ONLY_EVERY_DAYS} يوم بعد FBG / 2hPP بس (نفس قاعدة برنامج الزيارات).")
     if not _need_store():
         return
     data, err = _diabetes()
@@ -608,7 +609,7 @@ def page_diabetes(user: User, today: date):
         return
     pts = {k: p for k, p in data["patients"].items() if not p.get("branch") or user.sees(p["branch"])}
     due = [p for p in D.due_list({"patients": pts}, today)]
-    tabs = st.tabs([f"📅 ميعاد HbA1c (خلال أسبوع أو فات) ({len(due)})", "✍️ سجّل قراءة", f"👥 كل المرضى ({len(pts)})"])
+    tabs = st.tabs([f"📅 ميعاد المتابعة (خلال أسبوع أو فات) ({len(due)})", "✍️ سجّل قراءة", f"👥 كل المرضى ({len(pts)})"])
     with tabs[0]:
         if not due:
             st.info("مفيش حد ميعاده جه.")
