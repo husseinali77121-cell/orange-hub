@@ -41,7 +41,10 @@ def due_date(tests: list[str], prices: dict[str, dict], created: date) -> str:
 
 
 def new_report(user: User, *, branch: str, patient_name: str, lab_no: str, tests: list[str],
-               prices: dict[str, dict], now: datetime, note: str = "") -> dict:
+               prices: dict[str, dict], now: datetime, note: str = "", phone: str = "",
+               diabetic: str | None = None, order: dict | None = None) -> dict:
+    """`order`: the doctor's portal order this report answers (its id and doctor are kept on the report)."""
+    from .diabetes import DiabetesRuleError, check_answer
     branch = normalize(branch) or user.branch
     if not branch:
         raise ReportRuleError("اختار الفرع")
@@ -51,10 +54,22 @@ def new_report(user: User, *, branch: str, patient_name: str, lab_no: str, tests
         raise ReportRuleError("اسم المريض ورقم المعمل لازم يتكتبوا")
     if not tests:
         raise ReportRuleError("اختار تحليل واحد على الأقل")
+    try:
+        diabetic = check_answer(tests, diabetic, phone)
+    except DiabetesRuleError as e:
+        raise ReportRuleError(str(e)) from e
     rep = {"id": uuid.uuid4().hex[:12], "created_at": _ts(now), "branch": branch,
            "patient_name": patient_name.strip(), "lab_no": lab_no.strip(), "tests": list(tests),
            "due": due_date(tests, prices, now.date()), "written_by": user.username,
            "written_by_name": user.name, "status": PENDING, "review": None, "delivery": None, "events": []}
+    if phone.strip():
+        rep["phone"] = phone.strip()
+    if diabetic:
+        rep["diabetic"] = diabetic
+    if order:
+        rep["order_id"] = order["id"]
+        rep["doctor"] = order["doctor"]
+        rep["doctor_name"] = order["doctor_name"]
     _event(rep, user, "written", now, note)
     return rep
 

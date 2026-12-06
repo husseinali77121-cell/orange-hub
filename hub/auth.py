@@ -2,8 +2,10 @@
 
 [users.hussein]
 name = "د. حسين علي"
-role = "admin"            # admin | reviewer | staff
+role = "admin"            # admin | reviewer | staff | doctor
 branch = ""               # "" = both branches, or "La Cite" / "Diamond"
+phone = ""                # doctor only: WhatsApp number to tell them a result is ready
+clinic = ""               # doctor only: clinic name shown on orders
 password_hash = "pbkdf2_sha256$200000$<salt hex>$<hash hex>"
 
 Make a hash:  python -m hub.auth
@@ -16,7 +18,7 @@ import secrets as _secrets
 import time
 from dataclasses import dataclass
 
-ROLES = ("admin", "reviewer", "staff")
+ROLES = ("admin", "reviewer", "staff", "doctor")
 MAX_FAILS = 5
 LOCK_SECONDS = 60
 _ITER = 200_000
@@ -28,6 +30,8 @@ class User:
     name: str
     role: str
     branch: str  # "" = both
+    phone: str = ""
+    clinic: str = ""
 
     @property
     def can_review(self) -> bool:
@@ -36,6 +40,11 @@ class User:
     @property
     def is_admin(self) -> bool:
         return self.role == "admin"
+
+    @property
+    def is_doctor(self) -> bool:
+        """A referring doctor or clinic: sees only their own orders and results."""
+        return self.role == "doctor"
 
     def sees(self, branch: str) -> bool:
         return not self.branch or self.branch == branch
@@ -66,7 +75,8 @@ def load_users(users_cfg: dict) -> dict[str, tuple[User, str]]:
         if role not in ROLES:
             role = "staff"
         u = User(username=str(username).strip().lower(), name=str(cfg.get("name") or username),
-                 role=role, branch=normalize(cfg.get("branch", "")))
+                 role=role, branch=normalize(cfg.get("branch", "")),
+                 phone=str(cfg.get("phone", "")).strip(), clinic=str(cfg.get("clinic", "")).strip())
         out[u.username] = (u, str(cfg.get("password_hash", "")))
     return out
 

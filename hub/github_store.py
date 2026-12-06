@@ -71,3 +71,31 @@ class Repo:
             except Conflict:
                 continue
         raise GitHubError(f"مقدرتش أحفظ {path} بعد {retries} محاولات")
+
+    def read_bytes(self, path: str) -> bytes | None:
+        """A binary file (e.g. a result PDF). Missing -> None."""
+        r = self.http.get(f"{API}/repos/{self.repo}/contents/{path}", headers=self._h(),
+                          params={"ref": self.branch}, timeout=TIMEOUT)
+        if r.status_code == 404:
+            return None
+        if r.status_code != 200:
+            raise GitHubError(f"قراءة {path} فشلت ({r.status_code})")
+        meta = r.json()
+        raw = meta.get("content") or ""
+        if not raw and meta.get("sha"):
+            b = self.http.get(f"{API}/repos/{self.repo}/git/blobs/{meta['sha']}", headers=self._h(), timeout=TIMEOUT)
+            if b.status_code != 200:
+                raise GitHubError(f"قراءة {path} الكبير فشلت ({b.status_code})")
+            raw = b.json().get("content", "")
+        return base64.b64decode(raw)
+
+    def write_bytes(self, path: str, blob: bytes, message: str) -> None:
+        """Creates or replaces a binary file."""
+        r = self.http.get(f"{API}/repos/{self.repo}/contents/{path}", headers=self._h(),
+                          params={"ref": self.branch}, timeout=TIMEOUT)
+        body = {"message": message, "branch": self.branch, "content": base64.b64encode(blob).decode()}
+        if r.status_code == 200:
+            body["sha"] = r.json().get("sha")
+        w = self.http.put(f"{API}/repos/{self.repo}/contents/{path}", headers=self._h(), json=body, timeout=TIMEOUT)
+        if w.status_code not in (200, 201):
+            raise GitHubError(f"رفع {path} فشل ({w.status_code})")
