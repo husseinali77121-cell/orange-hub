@@ -127,3 +127,18 @@ def test_check_saved_on_report_blocks_silent_approval(monkeypatch):
     [b for b in at.button if "اعتماد" in b.label][0].click().run()
     assert any("الفحص الفني لقى" in e.value for e in at.error)
     assert list(http.files.values())[0][0][0]["status"] == "pending_review"
+
+
+def test_first_run_shows_setup_help_and_plain_password_login():
+    at = AppTest.from_file(APP, default_timeout=30)
+    at.run()
+    assert not at.exception
+    assert any("data_repo" in c.value for c in at.code) and any("ناقص" in w.value for w in at.warning)
+    at = AppTest.from_file(APP, default_timeout=30)
+    at.secrets["users"] = {"hussein": {"name": "حسين", "role": "admin", "password": "سر 123"}}
+    at.secrets["data_repo"] = "o/orange-hub-data"
+    at.run()
+    at.text_input[0].input("Hussein"); at.text_input[1].input("سر 123"); at.button[0].click().run()
+    assert not at.exception and at.sidebar.radio
+    at.sidebar.radio[0].set_value("حالة الربط").run()
+    assert not at.exception and any("github_token" in w.value for w in at.warning)

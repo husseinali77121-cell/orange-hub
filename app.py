@@ -37,6 +37,38 @@ TOKEN = sec("github_token", "")
 SOURCES = dict(sec("sources", {}) or {})
 
 
+# ── First run: what is still missing ───────────────────────────────────
+SETUP_SAMPLE = """github_token = "حط التوكن هنا"
+data_repo = "husseinali77121-cell/orange-hub-data"
+
+[users.hussein]
+name = "د. حسين علي"
+role = "admin"
+password = "اكتب كلمة سر هنا"
+"""
+
+
+def setup_missing() -> list[str]:
+    miss = []
+    if not sec("users"):
+        miss.append("مستخدم واحد على الأقل ([users.اسم])")
+    if not TOKEN:
+        miss.append("التوكن (github_token)")
+    if not (sec("data_repo") or dict(sec("hub_data", {}) or {}).get("repo")):
+        miss.append("مكان حفظ التقارير (data_repo)")
+    return miss
+
+
+def setup_help():
+    st.info("البوابة لسه محتاجة إعداد. افتح Streamlit ← Manage app ← ⋮ ← Settings ← Secrets، "
+            "والصق النص ده بعد ما تغيّر التوكن وكلمة السر، وبعدين Save.")
+    st.code(SETUP_SAMPLE, language="toml")
+    miss = setup_missing()
+    if miss:
+        st.warning("ناقص: " + "، ".join(miss))
+    st.caption("الخطوات كاملة بالصور في ملف SETUP_AR.md في الريبو.")
+
+
 # ── Login ───────────────────────────────────────────────────────────────
 def login() -> User | None:
     if st.session_state.get("user"):
@@ -44,7 +76,7 @@ def login() -> User | None:
     users = load_users(dict(sec("users", {}) or {}))
     st.title("🟠 Orange Hub")
     if not users:
-        st.error("مفيش مستخدمين في الـ Secrets. شوف README، جزء «المستخدمين».")
+        setup_help()
         return None
     guard = LoginGuard(st.session_state.setdefault("_login", {}))
     with st.form("login"):
@@ -90,8 +122,10 @@ def price_data():
 
 def reports_repo() -> Repo | None:
     cfg = dict(sec("hub_data", {}) or {})
-    if not cfg.get("repo"):
-        return None
+    if not cfg.get("repo") and sec("data_repo"):  # short form: data_repo = "owner/orange-hub-data"
+        cfg = {"repo": str(sec("data_repo")).strip()}
+    if not cfg.get("repo") or not (cfg.get("token") or TOKEN):
+        return None  # pages then show "مكان حفظ التقارير مش متحدد" instead of crashing
     return Repo(cfg.get("token") or TOKEN, cfg["repo"], cfg.get("branch", "main"))
 
 
@@ -99,7 +133,7 @@ def reports_repo() -> Repo | None:
 def _reports(months: tuple[str, ...]):
     repo = reports_repo()
     if not repo:
-        return None, "مكان حفظ التقارير مش متحدد (hub_data في الـ Secrets)"
+        return None, "مكان حفظ التقارير مش متحدد (data_repo والتوكن في الـ Secrets)"
     out = []
     try:
         for m in months:
@@ -286,7 +320,7 @@ def _card(rep: dict, today: date):
 def page_reports(user: User, today: date):
     st.header("📋 مراجعة التقارير قبل التسليم")
     if not reports_repo():
-        st.error("مكان حفظ التقارير مش متحدد. ضيف [hub_data] في الـ Secrets (شوف README).")
+        st.error("مكان حفظ التقارير مش متحدد. ضيف data_repo و github_token في الـ Secrets (شوف SETUP_AR.md).")
         return
     reps, err = _reports(tuple(month_keys(today, 1)))
     if reps is None:
@@ -407,6 +441,9 @@ def page_apps(user: User, today: date):
 
 def page_status(user: User, today: date):
     st.header("🔌 حالة الربط")
+    miss = setup_missing()
+    if miss:
+        st.warning("ناقص في الـ Secrets: " + "، ".join(miss))
     for kind, label in [("visits", "الزيارات المنزلية"), ("quotes", "الأسعار والتسويق"), ("qc", "QC"), ("inventory", "المخزن")]:
         data, err = _load(kind, today)
         repo = dict(SOURCES.get(kind, {})).get("repo", "—")
@@ -423,7 +460,7 @@ DIAB_Q = "هل المريض مريض سكر؟ (لازم لو فيه FBG / 2hPP /
 def _orders(months: tuple[str, ...]):
     repo = reports_repo()
     if not repo:
-        return None, "مكان الحفظ مش متحدد (hub_data في الـ Secrets)"
+        return None, "مكان الحفظ مش متحدد (data_repo والتوكن في الـ Secrets)"
     out = []
     try:
         for m in months:
@@ -438,7 +475,7 @@ def _orders(months: tuple[str, ...]):
 def _diabetes():
     repo = reports_repo()
     if not repo:
-        return None, "مكان الحفظ مش متحدد (hub_data في الـ Secrets)"
+        return None, "مكان الحفظ مش متحدد (data_repo والتوكن في الـ Secrets)"
     try:
         data, _ = repo.read(D.PATH, {"patients": {}})
     except GitHubError as e:
@@ -474,7 +511,7 @@ def _users_by_name() -> dict:
 def _need_store() -> bool:
     if reports_repo():
         return True
-    st.error("مكان الحفظ مش متحدد. ضيف [hub_data] في الـ Secrets (شوف README).")
+    st.error("مكان الحفظ مش متحدد. ضيف data_repo و github_token في الـ Secrets (شوف SETUP_AR.md).")
     return False
 
 

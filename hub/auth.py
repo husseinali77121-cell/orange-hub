@@ -6,9 +6,11 @@ role = "admin"            # admin | reviewer | staff | doctor
 branch = ""               # "" = both branches, or "La Cite" / "Diamond"
 phone = ""                # doctor only: WhatsApp number to tell them a result is ready
 clinic = ""               # doctor only: clinic name shown on orders
-password_hash = "pbkdf2_sha256$200000$<salt hex>$<hash hex>"
+password = "..."          # plain password: simplest, Streamlit Secrets are private to the app owner
+# or, instead of password:
+password_hash = "pbkdf2_sha256$200000$<salt hex>$<hash hex>"   # python -m hub.auth
 
-Make a hash:  python -m hub.auth
+If both are given, password_hash wins.
 """
 from __future__ import annotations
 
@@ -57,6 +59,10 @@ def hash_password(password: str, salt: str | None = None, iterations: int = _ITE
 
 
 def verify_password(password: str, stored: str) -> bool:
+    """stored = a pbkdf2 hash, or "plain:<password>" for a password typed as-is in Secrets."""
+    if isinstance(stored, str) and stored.startswith("plain:"):
+        want = stored[len("plain:"):]
+        return bool(want) and hmac.compare_digest(password.encode("utf-8"), want.encode("utf-8"))
     try:
         algo, iters, salt, want = stored.split("$")
         if algo != "pbkdf2_sha256":
@@ -77,7 +83,9 @@ def load_users(users_cfg: dict) -> dict[str, tuple[User, str]]:
         u = User(username=str(username).strip().lower(), name=str(cfg.get("name") or username),
                  role=role, branch=normalize(cfg.get("branch", "")),
                  phone=str(cfg.get("phone", "")).strip(), clinic=str(cfg.get("clinic", "")).strip())
-        out[u.username] = (u, str(cfg.get("password_hash", "")))
+        h = str(cfg.get("password_hash", "") or "").strip()
+        plain = str(cfg.get("password", "") or "")
+        out[u.username] = (u, h if h else (f"plain:{plain}" if plain else ""))
     return out
 
 
