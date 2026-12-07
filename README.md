@@ -63,10 +63,12 @@
 - اللي بيتحفظ على التقرير: الملاحظات والعدد والـ interpretation المقترح بس، مش الـ PDF.
 
 ## التشغيل على Streamlit Cloud
-1. اعمل ريبو **خاص** فاضي لحفظ التقارير، مثلاً `orange-hub-data`.
-2. share.streamlit.io ← New app ← الريبو `orange-hub` ← الملف `app.py`.
-3. Advanced settings ← Secrets: انسخ `.streamlit/secrets.toml.example` وعدّل القيم.
-4. لكل مستخدم: `python -m hub.auth` بيطلب كلمة السر ويطلعلك `password_hash` تحطه في الـ Secrets.
+الخطوات بالتفصيل، خطوة خطوة ومن غير أي برامج على الكمبيوتر: [SETUP_AR.md](SETUP_AR.md).
+
+باختصار: ريبو خاص `orange-hub-data` ← توكن Fine-grained بصلاحية Contents: Read and write عليه ← نشر `app.py`
+على Streamlit ← في الـ Secrets: `github_token` و `data_repo` ومستخدم بـ `password`.
+كلمة السر بتتكتب عادي في `password` (الـ Secrets مش ظاهرة لحد غيرك). اللي عايز يخزنها مشفرة يقدر يستخدم
+`password_hash` (`python -m hub.auth`) بدلها.
 
 ## قائمة الأسعار
 `data/prices.json` اتعمل من PDF «orange price list 6-12-2026» بالأمر:

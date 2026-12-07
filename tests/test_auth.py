@@ -30,3 +30,15 @@ def test_lockout_after_five_failures():
     assert g.attempt(users, "hussein", "pw") is None  # locked even with the right password
     t[0] += 61
     assert g.attempt(users, " HUSSEIN ", "pw").username == "hussein"
+
+
+def test_plain_password_in_secrets():
+    users = load_users({"Hussein": {"role": "admin", "password": "Orange 2026!"},
+                        "both": {"password": "plain", "password_hash": hash_password("hashed", iterations=1000)},
+                        "none": {"role": "staff"}})
+    g = LoginGuard({})
+    assert g.attempt(users, "hussein", "Orange 2026!").is_admin
+    assert g.attempt(users, "hussein", "orange 2026!") is None
+    assert g.attempt(users, "both", "plain") is None and g.attempt(users, "both", "hashed")  # hash wins
+    assert g.attempt(users, "none", "") is None
+    assert not verify_password("", "plain:")
