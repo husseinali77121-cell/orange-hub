@@ -24,7 +24,7 @@ def test_wrong_password_then_login_and_all_pages():
     at.text_input[0].input("hussein"); at.text_input[1].input("pw"); at.button[0].click().run()
     assert not at.exception
     pages = at.sidebar.radio[0].options
-    assert pages == ["لوحة النهارده", "مراجعة التقارير", "طلبات الأطباء", "متابعة السكر", "قائمة الأسعار", "البرامج",
+    assert pages == ["لوحة النهارده", "مراجعة التقارير", "فحص تقرير", "طلبات الأطباء", "متابعة السكر", "قائمة الأسعار", "البرامج",
                      "تقرير التحويلات الشهري", "حالة الربط"]
     for p in pages:
         at.sidebar.radio[0].set_value(p).run()
@@ -80,3 +80,50 @@ def test_report_review_flow_in_the_app(monkeypatch):
     assert not at.exception
     saved = list(http.files.values())[0][0]
     assert saved[0]["status"] == "approved" and saved[0]["review"]["by"] == "doc"
+
+
+def test_quick_check_page():
+    at = _app().run()
+    at.text_input[0].input("hussein"); at.text_input[1].input("pw"); at.button[0].click().run()
+    at.sidebar.radio[0].set_value("فحص تقرير").run()
+    at.radio[0].set_value("M"); at.number_input[0].set_value(40)
+    at.text_area[0].input("Hemoglobin 13.0 g/dL 12.0 - 15.5\nComment: all results are within normal limits").run()
+    [b for b in at.button if "افحص" in b.label][0].click().run()
+    assert not at.exception
+    assert "رينج النوع التاني" in at.dataframe[0].value["النوع"].tolist()
+
+
+def test_check_saved_on_report_blocks_silent_approval(monkeypatch):
+    import hub.github_store as gs
+    from tests.test_prices_and_store import FakeHTTP
+    http = FakeHTTP()
+    monkeypatch.setattr(gs.requests, "Session", lambda: http)
+    at = _app()
+    h = hash_password("pw", iterations=1000)
+    at.secrets["users"] = {"tech": {"name": "فني", "role": "staff", "branch": "La Cite", "password_hash": h},
+                           "doc": {"name": "دكتور", "role": "reviewer", "password_hash": h}}
+    at.secrets["github_token"] = "t"
+    at.secrets["hub_data"] = {"repo": "o/orange-hub-data"}
+
+    def login(u):
+        if "user" in at.session_state:
+            del at.session_state["user"]
+        at.run()
+        at.text_input[0].input(u); at.text_input[1].input("pw"); at.button[0].click().run()
+        at.sidebar.radio[0].set_value("مراجعة التقارير").run()
+
+    login("tech")
+    at.text_input[0].input("مريض"); at.text_input[1].input("9")
+    at.multiselect[0].select("CBC")
+    at.button[0].click().run()
+    login("doc")
+    [r for r in at.radio if r.label == "النوع"][0].set_value("M")
+    at.text_area[0].input("Hemoglobin 13.0 g/dL 12.0 - 15.5").run()
+    [b for b in at.button if "افحص" in b.label][0].click().run()
+    [b for b in at.button if "احفظ نتيجة الفحص" in b.label][0].click().run()
+    assert not at.exception
+    saved = list(http.files.values())[0][0][0]
+    assert saved["check"]["counts"]["error"] == 1
+    [b for b in at.button if "اعتماد" in b.label][0].click().run()
+    assert any("الفحص الفني لقى" in e.value for e in at.error)
+    assert list(http.files.values())[0][0][0]["status"] == "pending_review"

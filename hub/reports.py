@@ -6,6 +6,9 @@ Rules:
   * a report cannot be marked delivered before it is approved;
   * a returned report needs a reason, goes back to the writer, and comes back to review after the fix;
   * a delivered report can be amended (with a reason): it goes back to review, and the old delivery stays in the history.
+  * the technical check (hub/report_check.py) can be saved on a pending report. If it found red errors, approving
+    needs a written note (the reviewer says they looked at them). With require_check=True, no approval without a
+    check made after the last fix.
 Every step is appended to `events` and nothing is ever deleted.
 """
 from __future__ import annotations
@@ -79,7 +82,24 @@ def _need(rep: dict, *states: str) -> None:
         raise ReportRuleError(f"التقرير حالته «{STATUS_AR.get(rep['status'], rep['status'])}»، الخطوة دي مش مسموحة دلوقتي")
 
 
-def approve(rep: dict, user: User, now: datetime, note: str = "") -> dict:
+def attach_check(rep: dict, user: User, now: datetime, summary: dict, age=None, sex: str | None = None) -> dict:
+    """Saves the result of the technical check on the report (findings only, not the PDF)."""
+    _need(rep, PENDING, RETURNED)
+    counts = summary.get("counts", {})
+    rep["check"] = {"at": _ts(now), "by": user.username, "by_name": user.name, "age": age, "sex": sex, **summary}
+    _event(rep, user, "checked", now, f"🔴 {counts.get('error', 0)} · 🟡 {counts.get('warn', 0)}")
+    return rep
+
+
+def check_errors(rep: dict) -> int | None:
+    """Red errors of the last check, or None when there is no valid check (never checked, or fixed since)."""
+    chk = rep.get("check")
+    if not chk or chk.get("stale"):
+        return None
+    return int(chk.get("counts", {}).get("error", 0))
+
+
+def approve(rep: dict, user: User, now: datetime, note: str = "", require_check: bool = False) -> dict:
     _need(rep, PENDING)
     if not user.can_review:
         raise ReportRuleError("الاعتماد للمراجعين والمدير بس")
@@ -87,8 +107,14 @@ def approve(rep: dict, user: User, now: datetime, note: str = "") -> dict:
         raise ReportRuleError("مينفعش تعتمد تقرير انت اللي كاتبه، لازم حد تاني يراجعه")
     if not user.sees(rep["branch"]):
         raise ReportRuleError("التقرير ده من فرع تاني")
+    errors = check_errors(rep)
+    if errors is None and require_check:
+        raise ReportRuleError("لازم الفحص الفني يتعمل ويتحفظ الأول (أو يتعاد بعد آخر تصحيح)")
+    if errors and not note.strip():
+        raise ReportRuleError(f"الفحص الفني لقى {errors} غلط 🔴. رجّعه للتصحيح، أو اكتب في الملاحظة إنك راجعتهم ومش غلط")
     rep["status"] = APPROVED
-    rep["review"] = {"by": user.username, "by_name": user.name, "at": _ts(now), "result": "approved", "note": note.strip()}
+    rep["review"] = {"by": user.username, "by_name": user.name, "at": _ts(now), "result": "approved", "note": note.strip(),
+                     "check_errors": errors}
     _event(rep, user, "approved", now, note)
     return rep
 
@@ -112,6 +138,8 @@ def resubmit(rep: dict, user: User, now: datetime, note: str = "") -> dict:
     if user.username != rep["written_by"] and not user.is_admin:
         raise ReportRuleError("اللي كتب التقرير هو اللي يبعته تاني بعد التصحيح")
     rep["status"] = PENDING
+    if rep.get("check"):
+        rep["check"]["stale"] = True  # the report changed: the old check no longer counts
     _event(rep, user, "resubmitted", now, note)
     return rep
 
@@ -139,6 +167,8 @@ def amend(rep: dict, user: User, now: datetime, reason: str) -> dict:
         rep["previous_deliveries"].append(rep["delivery"])
     rep["status"], rep["delivery"], rep["review"] = PENDING, None, None
     rep["amended"] = int(rep.get("amended", 0)) + 1
+    if rep.get("check"):
+        rep["check"]["stale"] = True
     _event(rep, user, "amended", now, reason)
     return rep
 

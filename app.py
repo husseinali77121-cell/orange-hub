@@ -11,6 +11,7 @@ import copy
 from hub import diabetes as D
 from hub import prices as P
 from hub import referrals as O
+from hub import report_check as C
 from hub import reports as R
 from hub.auth import LoginGuard, User, load_users
 from hub.branches import BRANCHES, LABELS
@@ -201,6 +202,74 @@ def _run(action, ok_msg):
     st.rerun()
 
 
+CHECK_REQUIRED = bool(dict(sec("report_check", {}) or {}).get("required", False))
+
+
+def _check_badge(rep: dict) -> str:
+    n = R.check_errors(rep)
+    if n is None:
+        return "لسه متفحصش" if not rep.get("check") else "اتصلّح بعد الفحص، افحصه تاني"
+    c = rep["check"]["counts"]
+    return f"🔴 {c.get('error', 0)} · 🟡 {c.get('warn', 0)} · 🔵 {c.get('info', 0)}"
+
+
+def _show_issues(issues: list[dict]):
+    if not issues:
+        st.success("✅ الفحص ملقاش أخطاء.")
+        return
+    st.dataframe(pd.DataFrame([{"المستوى": C.LEVEL_AR[i["level"]], "التحليل": i["test"], "النوع": i["kind"],
+                                "التفاصيل": i["msg"], "يتصلّح إزاي": i["fix"], "المرجع": i["source"]} for i in issues]),
+                 hide_index=True, width="stretch")
+
+
+def _check_ui(key: str, user: User, rep: dict | None = None):
+    """Upload the Real Lab PDF (or paste its text) -> technical + interpretation check."""
+    prev = (rep or {}).get("check") or {}
+    c1, c2 = st.columns(2)
+    sex = c1.radio("النوع", ["M", "F"], index=["M", "F"].index(prev["sex"]) if prev.get("sex") in ("M", "F") else None,
+                   format_func={"M": "ذكر", "F": "أنثى"}.get, horizontal=True, key=f"sx{key}")
+    age = c2.number_input("السن (سنين)", 0, 120, value=prev.get("age"), key=f"ag{key}")
+    pdf = st.file_uploader("PDF التقرير من ريال لاب", type=["pdf"], key=f"pdf{key}")
+    txt = st.text_area("أو الصق نص التقرير (سطر لكل تحليل: الاسم النتيجة الوحدة الرينج)", key=f"tx{key}", height=120)
+    if st.button("🔬 افحص التقرير", key=f"go{key}"):
+        try:
+            text = C.pdf_text(pdf.getvalue()) if pdf else txt
+        except Exception as e:  # broken or scanned PDF
+            st.error(f"مقدرتش أقرا الـ PDF: {e}")
+            return
+        st.session_state[f"res{key}"] = (C.check(text, age=age, sex=sex), age, sex)
+    if f"res{key}" not in st.session_state:
+        return
+    res, age, sex = st.session_state[f"res{key}"]
+    if not res.rows:
+        st.warning("مقريتش ولا تحليل من التقرير. لو ده PDF من ريال لاب ابعته (من غير اسم المريض) عشان أظبط القراءة عليه.")
+        return
+    n = res.counts()
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("تحاليل اتقرت", len(res.rows)); c2.metric("🔴 أخطاء", n["error"])
+    c3.metric("🟡 راجعه", n["warn"]); c4.metric("🔵 للعلم", n["info"])
+    _show_issues([i.as_dict() for i in res.issues])
+    if res.interpretation:
+        st.markdown("**Interpretation مقترح (يتراجع من الدكتور قبل ما يتكتب):**")
+        st.code("\n".join(res.interpretation), language=None)
+    with st.expander("التحاليل اللي البرنامج قراها (اتأكد إنها مقرية صح)"):
+        st.dataframe(pd.DataFrame([{"التحليل": r.canonical or r.name, "كما كُتب": r.name, "النتيجة": r.value_raw,
+                                    "الوحدة": r.unit, "الرينج": r.ref, "Flag": r.flag} for r in res.rows]), hide_index=True)
+        if res.comments:
+            st.caption("التعليق المكتوب: " + " ".join(res.comments))
+        if res.unread_lines:
+            st.caption("سطور فيها أرقام ومتفهمتش: " + " | ".join(res.unread_lines))
+    if rep is not None and st.button("💾 احفظ نتيجة الفحص على التقرير", key=f"sv{key}", type="primary"):
+        _run(lambda: _act(rep, R.attach_check, user, now_cairo(), res.summary(), age=age, sex=sex), "اتحفظ الفحص")
+
+
+def page_check(user: User, today: date):
+    st.header("🔬 فحص تقرير قبل التسليم")
+    st.caption("فحص سريع من غير ما يتسجل: الرينج، الوحدات، الـ Flag، القيم الحرجة والمستحيلة، توافق التحاليل مع بعض "
+               "(CBC، الدهون، الكبد، الكلى، السكر، الغدة)، والـ interpretation المكتوب.")
+    _check_ui("quick", user)
+
+
 def _card(rep: dict, today: date):
     late = " · ⏰ متأخر" if R.is_late(rep, today) else ""
     st.markdown(f"**{rep['patient_name']}** · رقم {rep['lab_no']} · {LABELS.get(rep['branch'], rep['branch'])}{late}")
@@ -210,6 +279,8 @@ def _card(rep: dict, today: date):
                + (" · 🩸 مريض سكر" if rep.get("diabetic") == D.YES else ""))
     if rep.get("review") and rep["status"] == R.RETURNED:
         st.warning(f"رجّعه {rep['review']['by_name']}: {rep['review']['note']}")
+    if rep["status"] in (R.PENDING, R.RETURNED):
+        st.caption(f"🔬 الفحص الفني: {_check_badge(rep)}")
 
 
 def page_reports(user: User, today: date):
@@ -248,6 +319,14 @@ def page_reports(user: User, today: date):
         for rep in [r for r in reps if r["status"] == R.PENDING]:
             with st.container(border=True):
                 _card(rep, today)
+                with st.expander("🔬 الفحص الفني و الـ interpretation"):
+                    if rep.get("check") and not rep["check"].get("stale"):
+                        st.caption(f"آخر فحص: {rep['check']['by_name']} {rep['check']['at'][11:16]}")
+                        _show_issues(rep["check"].get("issues", []))
+                        if rep["check"].get("interpretation"):
+                            st.code("\n".join(rep["check"]["interpretation"]), language=None)
+                        st.divider()
+                    _check_ui(rep["id"], user, rep)
                 if not user.can_review:
                     st.caption("المراجعة للمراجعين والمدير.")
                 elif rep["written_by"] == user.username:
@@ -256,7 +335,7 @@ def page_reports(user: User, today: date):
                     note = st.text_input("ملاحظة / سبب الرجوع", key=f"n{rep['id']}")
                     c1, c2 = st.columns(2)
                     if c1.button("✅ اعتماد", key=f"a{rep['id']}", type="primary"):
-                        _run(lambda: _act(rep, R.approve, user, now_cairo(), note), "اتعتمد")
+                        _run(lambda: _act(rep, R.approve, user, now_cairo(), note, require_check=CHECK_REQUIRED), "اتعتمد")
                     if c2.button("↩️ رجّعه للتصحيح", key=f"s{rep['id']}"):
                         _run(lambda: _act(rep, R.send_back, user, now_cairo(), note), "اترجع للتصحيح")
     with tabs[2]:
@@ -666,7 +745,8 @@ if user:
         pages = {"طلب تحاليل": page_doctor_order, "طلباتي والنتايج": page_doctor_orders,
                  "تقريري الشهري": page_doctor_month}
     else:
-        pages = {"لوحة النهارده": page_today, "مراجعة التقارير": page_reports, "طلبات الأطباء": page_incoming,
+        pages = {"لوحة النهارده": page_today, "مراجعة التقارير": page_reports, "فحص تقرير": page_check,
+                 "طلبات الأطباء": page_incoming,
                  "متابعة السكر": page_diabetes, "قائمة الأسعار": page_prices, "البرامج": page_apps}
         if user.can_review:
             pages["تقرير التحويلات الشهري"] = page_referrals_month
