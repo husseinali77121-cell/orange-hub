@@ -18,12 +18,10 @@ from hub.branches import BRANCHES, LABELS
 from hub.github_store import GitHubError, Repo
 from hub.metrics import inventory_alerts, month_keys, now_cairo, qc_summary, quotes_summary, visits_summary
 from hub import sources as S
+from hub import ui as UI
 
 st.set_page_config(page_title="Orange Hub", page_icon="🟠", layout="wide")
-st.markdown("""<style>
-html, body, [class*="css"], .stMarkdown, .stTextInput, .stSelectbox {direction: rtl; text-align: right;}
-[data-testid="stMetricValue"] {direction: ltr;}
-</style>""", unsafe_allow_html=True)
+UI.inject_theme()
 
 
 def sec(key, default=None):
@@ -74,15 +72,16 @@ def login() -> User | None:
     if st.session_state.get("user"):
         return st.session_state["user"]
     users = load_users(dict(sec("users", {}) or {}))
-    st.title("🟠 Orange Hub")
+    UI.login_header()
     if not users:
         setup_help()
         return None
     guard = LoginGuard(st.session_state.setdefault("_login", {}))
-    with st.form("login"):
+    _, mid, _ = st.columns([1, 2, 1])
+    with mid, st.form("login"):
         u = st.text_input("اسم المستخدم")
         p = st.text_input("كلمة السر", type="password")
-        ok = st.form_submit_button("دخول", type="primary")
+        ok = st.form_submit_button("دخول", type="primary", width="stretch")
     if guard.locked_for():
         st.error(f"محاولات كتير غلط. استنى {guard.locked_for()} ثانية.")
     elif ok:
@@ -146,71 +145,68 @@ def _reports(months: tuple[str, ...]):
 
 # ── Pages ───────────────────────────────────────────────────────────────
 def page_today(user: User, today: date):
-    st.header(f"لوحة النهارده · {today:%d-%m-%Y}")
-    if st.button("🔄 تحديث الأرقام"):
-        _load.clear(); _reports.clear()
+    hero_sub = f"{AR_DAYS[today.weekday()]} {today:%d-%m-%Y} · أهلاً {user.name}"
+    UI.hero("لوحة النهارده", hero_sub)
     visits, ev = _load("visits", today)
     quotes, eq = _load("quotes", today)
     qc, eqc = _load("qc", today)
     inv, ei = _load("inventory", today)
     reps, er = _reports(tuple(month_keys(today, 1)))
     branches = [b for b in BRANCHES if user.sees(b)]
-    cols = st.columns(len(branches))
-    for col, b in zip(cols, branches):
-        with col:
-            st.subheader(f"فرع {LABELS[b]}")
-            st.markdown("**📋 مراجعة التقارير**")
+    tabs = st.tabs([f"فرع {LABELS[b]}" for b in branches]) if len(branches) > 1 else [st.container()]
+    off = "مش متوصل لسه · اربطه من «حالة الربط»"
+    for tab, b in zip(tabs, branches):
+        with tab:
             if reps is None:
-                st.caption(er)
+                UI.card("📋", "مراجعة التقارير", off=er)
             else:
                 mine = [r for r in reps if r["branch"] == b]
-                c1, c2, c3 = st.columns(3)
-                c1.metric("مستني مراجعة", sum(r["status"] == R.PENDING for r in mine))
-                c2.metric("جاهز للتسليم", sum(r["status"] == R.APPROVED for r in mine))
-                c3.metric("متأخر عن ميعاده", sum(R.is_late(r, today) for r in mine))
-            st.markdown("**🏠 الزيارات المنزلية**")
+                pend = sum(r["status"] == R.PENDING for r in mine)
+                ready = sum(r["status"] == R.APPROVED for r in mine)
+                late = sum(R.is_late(r, today) for r in mine)
+                UI.card("📋", "مراجعة التقارير", [UI.kpi("مستني مراجعة", pend, UI.tone(pend, warn_if_any=True)),
+                                                  UI.kpi("جاهز للتسليم", ready, "good" if ready else ""),
+                                                  UI.kpi("متأخر عن ميعاده", late, UI.tone(late, bad_if_any=True))])
             if visits is None:
-                st.caption(ev)
+                UI.card("🏠", "الزيارات المنزلية", off=off)
             else:
                 s = visits_summary(visits, today, b)
-                c1, c2, c3 = st.columns(3)
-                c1.metric("زيارات النهارده", s["today"], f"{s['done']} تمت")
-                c2.metric("بكرة", s["tomorrow"])
-                c3.metric("فات ميعادها ومفتوحة", s["overdue_open"])
-                st.caption(f"المتوقع النهارده {s['expected_total']:,.0f} ج · اتحصّل {s['paid_today']:,.0f} ج · "
-                           f"زيارات تمت ومش مدفوعة: {s['unpaid_done']}")
-            st.markdown("**💬 عروض الأسعار**")
+                UI.card("🏠", "الزيارات المنزلية",
+                        [UI.kpi("النهارده", s["today"], note=f"{s['done']} تمت"), UI.kpi("بكرة", s["tomorrow"]),
+                         UI.kpi("فات ميعادها", s["overdue_open"], UI.tone(s["overdue_open"], warn_if_any=True))],
+                        note=f"المتوقع {s['expected_total']:,.0f} ج · اتحصّل {s['paid_today']:,.0f} ج · "
+                             f"تمت ومش مدفوعة: {s['unpaid_done']}")
             if quotes is None:
-                st.caption(eq)
+                UI.card("💬", "عروض الأسعار", off=off)
             else:
                 s = quotes_summary(quotes, today, b)
-                c1, c2, c3 = st.columns(3)
-                c1.metric("عروض اتعملت", s["quotes"])
-                c2.metric("اتبعتت", s["sent"], f"{s['sent_value']:,.0f} ج")
-                c3.metric("بيعة ضاعت", s["lost"])
-            st.markdown("**🧪 QC**")
+                UI.card("💬", "عروض الأسعار",
+                        [UI.kpi("اتعملت", s["quotes"]), UI.kpi("اتبعتت", s["sent"], note=f"{s['sent_value']:,.0f} ج"),
+                         UI.kpi("بيعة ضاعت", s["lost"], UI.tone(s["lost"], warn_if_any=True))])
             if qc is None:
-                st.caption(eqc)
+                UI.card("🧪", "QC", off=off)
             else:
                 s = qc_summary(qc, today, b)
-                c1, c2, c3 = st.columns(3)
-                c1.metric("Runs النهارده", s["runs"])
-                c2.metric("Reject", s["rejects"])
-                c3.metric("Reject من غير CAPA", s["open_rejects"])
-                if s["reject_tests"]:
-                    st.error("Reject: " + "، ".join(s["reject_tests"]))
-            st.markdown("**📦 المخزن**")
+                UI.card("🧪", "QC", [UI.kpi("Runs النهارده", s["runs"]),
+                                     UI.kpi("Reject", s["rejects"], UI.tone(s["rejects"], bad_if_any=True)),
+                                     UI.kpi("من غير CAPA", s["open_rejects"], UI.tone(s["open_rejects"], warn_if_any=True))],
+                        alert=("Reject: " + "، ".join(s["reject_tests"])) if s["reject_tests"] else "")
             if inv is None:
-                st.caption(ei)
+                UI.card("📦", "المخزن", off=off)
             else:
                 s = inventory_alerts(inv, today, b)
-                c1, c2 = st.columns(2)
-                c1.metric("منتهي الصلاحية", len(s["expired"]))
-                c2.metric("هيخلص قريب", len(s["expiring"]))
+                UI.card("📦", "المخزن", [UI.kpi("منتهي الصلاحية", len(s["expired"]), UI.tone(len(s["expired"]), bad_if_any=True)),
+                                         UI.kpi("هيخلص قريب", len(s["expiring"]), UI.tone(len(s["expiring"]), warn_if_any=True))],
+                        note=f"آخر جرد نهائي: {s['last_count'] or '—'}")
                 if s["expired"] or s["expiring"]:
-                    with st.expander("التفاصيل"):
+                    with st.expander("تفاصيل الأصناف"):
                         st.dataframe(pd.DataFrame(s["expired"] + s["expiring"]), hide_index=True)
-                st.caption(f"آخر جرد نهائي: {s['last_count'] or '—'}")
+    if st.button("🔄 تحديث الأرقام", width="stretch"):
+        _load.clear(); _reports.clear()
+        st.rerun()
+
+
+AR_DAYS = ("الاتنين", "التلات", "الأربع", "الخميس", "الجمعة", "السبت", "الحد")
 
 
 def _save_new(rep: dict):
@@ -775,6 +771,9 @@ def page_diabetes(user: User, today: date):
 
 
 # ── Main ────────────────────────────────────────────────────────────────
+PAGE_ICONS = {"لوحة النهارده": "🏠", "مراجعة التقارير": "📋", "فحص تقرير": "🔬", "طلبات الأطباء": "🩺",
+              "متابعة السكر": "🩸", "قائمة الأسعار": "💰", "البرامج": "🧩", "تقرير التحويلات الشهري": "📈",
+              "حالة الربط": "🔌", "طلب تحاليل": "📝", "طلباتي والنتايج": "📄", "تقريري الشهري": "📊"}
 user = login()
 if user:
     today = now_cairo().date()
@@ -790,9 +789,12 @@ if user:
         if user.is_admin:
             pages["حالة الربط"] = page_status
     with st.sidebar:
-        st.markdown(f"### 🟠 Orange Hub\n{user.name}" + (f"\n\n{user.clinic}" if user.clinic else ""))
-        choice = st.radio("الصفحات", list(pages), label_visibility="collapsed")
-        if st.button("خروج"):
+        UI.brand()
+        UI.user_chip(user.name, user.role, user.clinic or (LABELS.get(user.branch, "") if user.branch else "الفرعين"))
+        choice = st.radio("الصفحات", list(pages), label_visibility="collapsed",
+                          format_func=lambda p: f"{PAGE_ICONS.get(p, '•')}  {p}")
+        st.divider()
+        if st.button("↩︎ خروج", width="stretch"):
             st.session_state.pop("user", None)
             st.rerun()
     pages[choice](user, today)

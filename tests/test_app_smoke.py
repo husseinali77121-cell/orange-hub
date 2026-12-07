@@ -17,13 +17,18 @@ def _app():
     return at
 
 
+def _names(options):
+    """Sidebar labels carry an icon in front ("🏠  لوحة النهارده"); the page name is after the two spaces."""
+    return [o.split("  ", 1)[-1] for o in options]
+
+
 def test_wrong_password_then_login_and_all_pages():
     at = _app().run()
     at.text_input[0].input("hussein"); at.text_input[1].input("bad"); at.button[0].click().run()
     assert any("غلط" in e.value for e in at.error)
     at.text_input[0].input("hussein"); at.text_input[1].input("pw"); at.button[0].click().run()
     assert not at.exception
-    pages = at.sidebar.radio[0].options
+    pages = _names(at.sidebar.radio[0].options)
     assert pages == ["لوحة النهارده", "مراجعة التقارير", "فحص تقرير", "طلبات الأطباء", "متابعة السكر", "قائمة الأسعار", "البرامج",
                      "تقرير التحويلات الشهري", "حالة الربط"]
     for p in pages:
@@ -40,8 +45,8 @@ def test_doctor_sees_only_portal_pages():
                                   "password_hash": hash_password("pw", iterations=1000)}}
     at.run()
     at.text_input[0].input("dr"); at.text_input[1].input("pw"); at.button[0].click().run()
-    assert at.sidebar.radio[0].options == ["طلب تحاليل", "طلباتي والنتايج", "تقريري الشهري"]
-    for p in at.sidebar.radio[0].options:
+    assert _names(at.sidebar.radio[0].options) == ["طلب تحاليل", "طلباتي والنتايج", "تقريري الشهري"]
+    for p in _names(at.sidebar.radio[0].options):
         at.sidebar.radio[0].set_value(p).run()
         assert not at.exception, p
 
