@@ -135,7 +135,8 @@ def reports_repo() -> Repo | None:
         cfg = {"repo": str(sec("data_repo")).strip()}
     if not cfg.get("repo") or not (cfg.get("token") or TOKEN):
         return None  # pages then show "مكان حفظ التقارير مش متحدد" instead of crashing
-    return Repo(cfg.get("token") or TOKEN, cfg["repo"], cfg.get("branch", "main"))
+    return Repo(cfg.get("token") or TOKEN, cfg["repo"], cfg.get("branch", "main"),
+                refuse_public_writes=True)
 
 
 @st.cache_data(ttl=60, show_spinner=False)
