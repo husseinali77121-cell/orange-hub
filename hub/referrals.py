@@ -72,6 +72,28 @@ def receive(order: dict, user: User, now: datetime, *, lab_no: str, branch: str,
     return rep
 
 
+def find_report_for_order(reports: list[dict], rep: dict) -> dict | None:
+    """A report already saved for the same order (a retry after the order-link save failed, or a
+    double click), or for the same lab number + branch + patient with no other order attached."""
+    for r in reports or []:
+        if rep.get("order_id") and r.get("order_id") == rep["order_id"]:
+            return r
+    for r in reports or []:
+        if (r.get("lab_no") == rep.get("lab_no") and r.get("branch") == rep.get("branch")
+                and r.get("patient_name") == rep.get("patient_name")
+                and r.get("order_id") in (None, rep.get("order_id"))):
+            return r
+    return None
+
+
+def add_report_once(reports: list[dict], rep: dict) -> tuple[list[dict], dict]:
+    """Append `rep` unless the same order already has a report. Returns (reports, the report to link)."""
+    found = find_report_for_order(reports, rep)
+    if found is not None:
+        return list(reports or []), found
+    return list(reports or []) + [rep], rep
+
+
 def link_report(order: dict, rep: dict, user: User, now: datetime) -> dict:
     if order["status"] != SENT:
         raise OrderRuleError("الطلب ده اتستلم أو اتلغى قبل كده")

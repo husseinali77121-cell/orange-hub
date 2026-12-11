@@ -17,12 +17,16 @@ from __future__ import annotations
 import hashlib
 import hmac
 import secrets as _secrets
+import threading
 import time
 from dataclasses import dataclass
 
 ROLES = ("admin", "reviewer", "staff", "doctor")
 MAX_FAILS = 5
 LOCK_SECONDS = 60
+FAIL_WINDOW = 15 * 60      # failures older than this are forgotten
+_MAX_TRACKED = 5000        # names kept in the shared store before old ones are dropped
+_LOCK = threading.Lock()
 _ITER = 200_000
 
 
@@ -90,28 +94,53 @@ def load_users(users_cfg: dict) -> dict[str, tuple[User, str]]:
 
 
 class LoginGuard:
-    """Counts failed attempts in one browser session and locks for a minute after 5."""
+    """Counts failed attempts PER USERNAME and locks that name for a minute after 5 failures in 15 minutes.
 
-    def __init__(self, state: dict, now=time.time):
-        self.s, self.now = state, now
-        self.s.setdefault("fails", 0)
-        self.s.setdefault("locked_until", 0.0)
+    `store` is shared by every visitor of the app (app.py passes a dict from st.cache_resource), so
+    refreshing the page or opening a new tab does not reset the count (before Dec 2026 it lived in
+    st.session_state, which a refresh wipes). The store maps username -> {"fails": [times],
+    "locked_until": time}."""
 
-    def locked_for(self) -> int:
-        return max(0, int(self.s["locked_until"] - self.now() + 0.999))
+    def __init__(self, store: dict, now=time.time):
+        self.store, self.now = store, now
+        self._last = ""
+
+    @staticmethod
+    def _key(username: str | None) -> str:
+        return (username or "").strip().lower()
+
+    def locked_for(self, username: str | None = None) -> int:
+        """Seconds left on the lock for this username (default: the last name tried here)."""
+        key = self._key(username) if username is not None else self._last
+        with _LOCK:
+            rec = self.store.get(key)
+            return max(0, int(rec["locked_until"] - self.now() + 0.999)) if rec else 0
 
     def attempt(self, users: dict, username: str, password: str) -> User | None:
-        if self.locked_for():
+        key = self._last = self._key(username)
+        if self.locked_for(key):
             return None
-        rec = users.get((username or "").strip().lower())
-        if rec and rec[1] and verify_password(password or "", rec[1]):
-            self.s["fails"] = 0
-            return rec[0]
-        self.s["fails"] += 1
-        if self.s["fails"] >= MAX_FAILS:
-            self.s["fails"] = 0
-            self.s["locked_until"] = self.now() + LOCK_SECONDS
+        rec = users.get(key)
+        ok = bool(rec and rec[1] and verify_password(password or "", rec[1]))
+        t = self.now()
+        with _LOCK:
+            if ok:
+                self.store.pop(key, None)
+                return rec[0]
+            entry = self.store.setdefault(key, {"fails": [], "locked_until": 0.0})
+            entry["fails"] = [x for x in entry["fails"] if t - x < FAIL_WINDOW] + [t]
+            if len(entry["fails"]) >= MAX_FAILS:
+                entry["fails"] = []
+                entry["locked_until"] = t + LOCK_SECONDS
+            self._prune(t)
         return None
+
+    def _prune(self, t: float) -> None:
+        if len(self.store) <= _MAX_TRACKED:
+            return
+        for k in [k for k, e in self.store.items()
+                  if e["locked_until"] <= t and all(t - x >= FAIL_WINDOW for x in e["fails"])]:
+            self.store.pop(k, None)
 
 
 if __name__ == "__main__":
