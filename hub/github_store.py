@@ -19,12 +19,53 @@ class Conflict(GitHubError):
     """Someone else saved the file first (stale sha)."""
 
 
+class PublicRepoError(GitHubError):
+    """Refused to write: the data repo is public (patient data must stay private)."""
+
+
+class _SafeSession:
+    """Wraps a requests session: a dropped connection / timeout becomes a GitHubError, so the
+    pages that already catch GitHubError show a message instead of a red traceback
+    (review 2026-12-11: staff/admin pages crashed when the internet dropped)."""
+
+    def __init__(self, inner):
+        self._s = inner
+
+    def _call(self, fn, url, **kw):
+        try:
+            return fn(url, **kw)
+        except requests.RequestException as e:
+            raise GitHubError(f"مفيش اتصال بـ GitHub دلوقتي ({type(e).__name__}) — اتأكد من النت وجرّب تاني") from e
+
+    def get(self, url, **kw):
+        return self._call(self._s.get, url, **kw)
+
+    def put(self, url, **kw):
+        return self._call(self._s.put, url, **kw)
+
+
 class Repo:
-    def __init__(self, token: str, repo: str, branch: str = "main", session=None):
+    def __init__(self, token: str, repo: str, branch: str = "main", session=None,
+                 refuse_public_writes: bool = False):
         if not token or not repo:
             raise GitHubError("token أو repo ناقص في الـ Secrets")
         self.token, self.repo, self.branch = token, repo.strip("/"), branch or "main"
-        self.http = session or requests.Session()
+        self.http = _SafeSession(session or requests.Session())
+        # The data repo holds patient names, phones and result PDFs: a write is refused while
+        # GitHub reports it public. "Unknown" (could not read the flag) does not block -- the
+        # write itself would then fail or succeed on its own merits.
+        self.refuse_public_writes = refuse_public_writes
+        self._public_checked: bool | None = None
+
+    def _guard_write(self) -> None:
+        if not self.refuse_public_writes:
+            return
+        if self._public_checked is None:
+            self._public_checked = self.is_public()
+        if self._public_checked:
+            raise PublicRepoError(
+                f"رفضت أحفظ: مستودع البيانات {self.repo} عام (Public) على GitHub وفيه بيانات مرضى. "
+                "خليه Private من GitHub ← Settings ← Danger Zone ← Change visibility، وبعدين جرّب تاني.")
 
     def _h(self) -> dict:
         return {"Authorization": f"Bearer {self.token}", "Accept": "application/vnd.github+json",
@@ -49,6 +90,7 @@ class Repo:
         return (json.loads(text) if text.strip() else default), meta.get("sha")
 
     def write(self, path: str, data: Any, message: str, sha: str | None) -> str:
+        self._guard_write()
         body = {"message": message, "branch": self.branch,
                 "content": base64.b64encode(json.dumps(data, ensure_ascii=False, indent=1).encode("utf-8")).decode()}
         if sha:
@@ -91,6 +133,7 @@ class Repo:
 
     def write_bytes(self, path: str, blob: bytes, message: str) -> None:
         """Creates or replaces a binary file."""
+        self._guard_write()
         r = self.http.get(f"{API}/repos/{self.repo}/contents/{path}", headers=self._h(),
                           params={"ref": self.branch}, timeout=TIMEOUT)
         body = {"message": message, "branch": self.branch, "content": base64.b64encode(blob).decode()}
