@@ -99,3 +99,15 @@ class Repo:
         w = self.http.put(f"{API}/repos/{self.repo}/contents/{path}", headers=self._h(), json=body, timeout=TIMEOUT)
         if w.status_code not in (200, 201):
             raise GitHubError(f"رفع {path} فشل ({w.status_code})")
+
+    def is_public(self) -> bool | None:
+        """True if GitHub says this repo is public, False if private, None if it could not be read.
+        Read-only (GET /repos/{repo}); never raises."""
+        try:
+            r = self.http.get(f"{API}/repos/{self.repo}", headers=self._h(), timeout=TIMEOUT)
+            if r.status_code != 200:
+                return None
+            private = r.json().get("private")
+        except Exception:  # noqa: BLE001 – a warning banner must never break the app
+            return None
+        return None if private is None else (not bool(private))

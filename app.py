@@ -76,21 +76,31 @@ def login() -> User | None:
     if not users:
         setup_help()
         return None
-    guard = LoginGuard(st.session_state.setdefault("_login", {}))
+    guard = LoginGuard(_login_failures())   # shared by all visitors: a refresh doesn't reset it
     _, mid, _ = st.columns([1, 2, 1])
     with mid, st.form("login"):
         u = st.text_input("اسم المستخدم")
         p = st.text_input("كلمة السر", type="password")
         ok = st.form_submit_button("دخول", type="primary", width="stretch")
-    if guard.locked_for():
-        st.error(f"محاولات كتير غلط. استنى {guard.locked_for()} ثانية.")
-    elif ok:
+    if ok:
+        if guard.locked_for(u):
+            st.error(f"محاولات كتير غلط. استنى {guard.locked_for(u)} ثانية.")
+            return None
         user = guard.attempt(users, u, p)
         if user:
             st.session_state["user"] = user
             st.rerun()
-        st.error("اسم المستخدم أو كلمة السر غلط.")
+        if guard.locked_for(u):
+            st.error(f"محاولات كتير غلط. استنى {guard.locked_for(u)} ثانية.")
+        else:
+            st.error("اسم المستخدم أو كلمة السر غلط.")
     return None
+
+
+@st.cache_resource
+def _login_failures() -> dict:
+    """Failed logins per username, kept for the whole app process (not per browser tab)."""
+    return {}
 
 
 # ── Data (cached 5 minutes) ─────────────────────────────────────────────
@@ -207,6 +217,25 @@ def page_today(user: User, today: date):
 
 
 AR_DAYS = ("الاتنين", "التلات", "الأربع", "الخميس", "الجمعة", "السبت", "الحد")
+
+
+def _save_new_for_order(rep: dict, order: dict) -> dict:
+    """Save the report of a received order only once: if a report for this order is already stored
+    (an earlier try whose order-link save failed, or a double click), reuse it. Returns the stored one."""
+    repo = reports_repo()
+    path = R.month_path(rep["created_at"])
+    for p in {R.month_path(order["created_at"])} - {path}:      # an earlier try may sit in the order's month
+        data, _ = repo.read(p, [])
+        found = O.find_report_for_order(data or [], rep)
+        if found is not None:
+            return found
+    used = {}
+
+    def mutate(data):
+        new, used["rep"] = O.add_report_once(data or [], rep)
+        return new
+    repo.update(path, mutate, f"report {rep['lab_no']}: written", [])
+    return used["rep"]
 
 
 def _save_new(rep: dict):
@@ -642,7 +671,7 @@ def page_incoming(user: User, today: date):
                 if c3.button("🧪 استلمت العينة", key=f"rc{o['id']}", type="primary"):
                     def go(o=o, lab_no=lab_no, b=b):
                         rep = O.receive(copy.deepcopy(o), user, now_cairo(), lab_no=lab_no, branch=b, prices=by_name)
-                        _save_new(rep)
+                        rep = _save_new_for_order(rep, o)   # no 2nd report if a retry follows a failed link
                         _order_update(o, O.link_report, rep, user, now_cairo())
                     _run(go, "اتسجل، والتقرير راح «مستني مراجعة»")
     with tabs[1]:
@@ -770,6 +799,22 @@ def page_diabetes(user: User, today: date):
                                                        f"diabetes stop {k}", {"patients": {}}), "اتوقفت")
 
 
+@st.cache_data(ttl=3600, show_spinner=False)
+def _data_repo_public(repo_name: str) -> bool | None:
+    repo = reports_repo()
+    return repo.is_public() if repo else None
+
+
+def warn_if_data_repo_public(user: User) -> None:
+    """Admins only: patient data must not sit in a public repo. Reads the repo's `private` flag; changes nothing."""
+    repo = reports_repo()
+    if not user.is_admin or not repo:
+        return
+    if _data_repo_public(repo.repo):
+        st.error(f"⚠️ مستودع البيانات `{repo.repo}` عام (Public) على GitHub — أي حد يقدر يشوف التقارير "
+                 "وبيانات المرضى. خليه Private من GitHub ← Settings ← Danger Zone ← Change visibility.")
+
+
 # ── Main ────────────────────────────────────────────────────────────────
 PAGE_ICONS = {"لوحة النهارده": "🏠", "مراجعة التقارير": "📋", "فحص تقرير": "🔬", "طلبات الأطباء": "🩺",
               "متابعة السكر": "🩸", "قائمة الأسعار": "💰", "البرامج": "🧩", "تقرير التحويلات الشهري": "📈",
@@ -797,4 +842,5 @@ if user:
         if st.button("↩︎ خروج", width="stretch"):
             st.session_state.pop("user", None)
             st.rerun()
+    warn_if_data_repo_public(user)
     pages[choice](user, today)
